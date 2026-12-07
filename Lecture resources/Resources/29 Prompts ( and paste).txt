@@ -1,0 +1,32 @@
+Audio, voice, and music for creative work: copy-and-paste prompts
+Prompts marked SCRIPT are word for word from the script. SUGGESTED prompts cover asides the script only describes.
+Fernway Tea Co. and Night Garden are fictional brands for course demos. Never name a real artist in a prompt.
+
+================================================================================
+1. Music bed with Create music  [SCRIPT]
+(Tools menu (Upload & tools), then Create music. Dropdowns: Instrumental; a calm genre such as ambient or lo-fi; Short length. Then send:)
+--------------------------------------------------------------------------------
+Create a calm instrumental track for a short evening tea video.
+Soft piano and warm ambient pads, slow tempo, gentle and unhurried, with a quiet, simple ending.
+It will sit under a voiceover, so keep the melody simple and leave room for speech.
+
+(Play about 15 seconds. Show the download options without downloading on camera, then download the MP3 afterwards for 5.4.)
+
+
+2. Optional aside: music from a photo  [SUGGESTED]
+(Upload Hero A from your Gemini chat in Create music, then send:)
+--------------------------------------------------------------------------------
+Create a calm instrumental track that fits the mood of this image. Slow and unhurried, soft and warm, with a simple ending. It will sit under a voiceover.
+
+
+3. Sound moment, from the video model  [SCRIPT wording for the sound line]
+(Add this line to any video prompt in Flow or Create video:)
+--------------------------------------------------------------------------------
+Sound: quiet room ambience and a soft kettle click. No music.
+
+
+4. Voiceover  [SCRIPT]
+See 5.3 - Night Garden voiceover script.txt:
+The kettle knows the day is done.
+Ten quiet minutes.
+Night Garden, by Fernway Tea Co.

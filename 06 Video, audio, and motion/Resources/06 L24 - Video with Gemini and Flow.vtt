@@ -1,0 +1,505 @@
+WEBVTT
+
+00:00:02.940 --> 00:00:04.690
+Now let's make things move.
+
+00:00:05.120 --> 00:00:07.570
+Video is the most exciting part of
+generative AI right now and it's
+
+00:00:07.600 --> 00:00:12.387
+also most confusing. The tools change names
+constantly and the plans and credits are complicated.
+
+00:00:12.417 --> 00:00:16.587
+It's easy to burn through your allowance making
+clips that you can't use, so in this lecture,
+
+00:00:16.617 --> 00:00:24.567
+let's keep it practical, and we'll make video in
+Google's tools, and what it costs you in plan terms.
+
+00:00:25.457 --> 00:00:28.353
+We'll cover how to write a video prompt and
+judge whether a clip is actually usable.
+
+00:00:28.383 --> 00:00:30.913
+There are two main places
+to make video with Google.
+
+00:00:30.963 --> 00:00:32.453
+The first is the Gemini app
+itself, in the tools menu.
+
+00:00:32.483 --> 00:00:34.053
+There's a Create video button.
+
+00:00:34.223 --> 00:00:38.493
+It's fast and conversational, and you'll
+describe a clip or upload images, which you'll
+
+00:00:38.523 --> 00:00:39.687
+get a short video back.
+
+00:00:39.717 --> 00:00:44.327
+This will happen right in the chat, and in some
+countries you can even make short looping GIFs.
+
+00:00:44.677 --> 00:00:49.547
+At the time I'm recording, video in the Gemini
+app needs one of Google's paid AI plans.
+
+00:00:49.857 --> 00:00:50.867
+The second is Flow.
+
+00:00:51.217 --> 00:00:53.787
+Flow is Google's
+dedicated AI video studio.
+
+00:00:53.977 --> 00:00:57.307
+It's where you go when you want more
+control and you want to choose a model.
+
+00:00:57.337 --> 00:01:01.487
+Set the first and last frames, give
+it reference images to keep a product
+
+00:01:01.517 --> 00:01:02.567
+or character consistent, and extend clips.
+
+00:01:03.997 --> 00:01:07.687
+It also organizes your work into projects, so all
+your clips and assets for a campaign live together.
+
+00:01:07.717 --> 00:01:11.407
+My rule of thumb is use the Gemini
+app for quick ideas and simple clips.
+
+00:01:11.457 --> 00:01:12.457
+Use Flow when the clips matter.
+
+00:01:12.683 --> 00:01:15.373
+Now the models. You'll see two names.
+
+00:01:15.443 --> 00:01:19.113
+There's Gemini Omni. Currently,
+Gemini Omni Flash 1.2
+
+00:01:19.143 --> 00:01:20.953
+is Google's newest video model.
+
+00:01:21.263 --> 00:01:23.673
+It powers video in the Gemini
+app and is the main model
+
+00:01:23.703 --> 00:01:28.393
+in Flow with features like longer clips and
+editing a video by describing the change.
+
+00:01:28.903 --> 00:01:32.793
+Veo is Google's video model family
+and you'll still find Veo 3.1 Lite in
+
+00:01:33.533 --> 00:01:35.443
+Flow as a lower-cost
+option for standard clips.
+
+00:01:36.653 --> 00:01:41.663
+The honest truth is, names have changed several
+times this year, so some older models are being
+
+00:01:41.693 --> 00:01:43.503
+retired, so don't memorize them.
+
+00:01:43.753 --> 00:01:46.143
+Before you can generate, look
+at the model picker in Flow's
+
+00:01:46.173 --> 00:01:50.323
+prompt box, and it shows which model is
+active, what it supports, and what it costs.
+
+00:01:50.893 --> 00:01:51.393
+If you choose
+
+00:01:51.413 --> 00:01:54.687
+a feature a model doesn't support,
+Flow will suggest a model that does.
+
+00:01:54.717 --> 00:01:56.220
+Now let's talk about cost in plain terms.
+
+00:01:56.250 --> 00:02:01.000
+Flow uses credits. Every clip costs some
+credits, and longer clips, higher resolution,
+
+00:02:01.030 --> 00:02:02.030
+premium models cost more.
+
+00:02:03.150 --> 00:02:08.180
+The exact numbers change, so I won't
+read them out, but check the settings in
+
+00:02:08.210 --> 00:02:11.060
+the prompt box before you generate,
+it shows you the current cost.
+
+00:02:11.410 --> 00:02:15.160
+Paid AI plans give you more credits, longer clips,
+and features like extending a video and upscaling it.
+
+00:02:16.240 --> 00:02:19.950
+Free users can still try Flow with
+shorter clips, depending on your country.
+
+00:02:20.360 --> 00:02:22.390
+And here's a habit that'll
+save you the most money.
+
+00:02:22.780 --> 00:02:24.390
+Draft cheap, finish expensive.
+
+00:02:24.600 --> 00:02:27.490
+Make your rough attempts at lower
+resolution or shorter lengths.
+
+00:02:27.600 --> 00:02:31.310
+Once a prompt is working, spend your
+credits on the final high-quality version.
+
+00:02:31.720 --> 00:02:36.153
+Flow even offers a lower resolution draft
+option on some models for exactly this reason.
+
+00:02:36.183 --> 00:02:39.173
+Now let's go over how a
+video prompt is structured.
+
+00:02:39.223 --> 00:02:41.213
+It's very similar to a five-part
+image prompt, with two additions.
+
+00:02:42.443 --> 00:02:45.493
+Subject. And here's
+how you add the action.
+
+00:02:46.223 --> 00:02:53.233
+You use stuff like not just a teapot, but more
+descriptive things, like steam slowly rises from a teapot.
+
+00:02:54.353 --> 00:02:56.753
+The next is setting, where and when.
+
+00:02:56.783 --> 00:03:02.173
+Camera, this is new because video needs a shot
+size like a close-up or wide and a movement,
+
+00:03:02.523 --> 00:03:06.087
+a slow push-in, a gentle pan, or a locked-off
+shot, which means the camera doesn't move.
+
+00:03:06.117 --> 00:03:10.967
+For calm premium brands, slow and simple
+camera moves almost always look better.
+
+00:03:11.497 --> 00:03:13.687
+Next is light and mood,
+which is the same as images.
+
+00:03:14.137 --> 00:03:18.947
+And sound, many of Google's video models
+can generate audio along with the picture,
+
+00:03:19.037 --> 00:03:23.367
+like ambient room tone, a kettle
+clicking off, or birdsong.
+
+00:03:23.697 --> 00:03:26.253
+So say what you want, or even say no
+music, so you can add your own later.
+
+00:03:26.283 --> 00:03:32.313
+Now let's go to a demo and we're going to go
+ahead and open Google Flow in the browser.
+
+00:03:32.550 --> 00:03:34.553
+So we're going to go ahead
+and create a new project.
+
+00:03:34.583 --> 00:03:40.353
+We're going to go ahead and prompt, and we're
+going to paste the prompt into the side.
+
+00:03:41.783 --> 00:03:43.073
+Here we cut off the prompt, so
+let's go ahead and resend this.
+
+00:03:43.550 --> 00:03:48.187
+So you can see here, it already asks me if I
+want to use a certain amount of video credit.
+
+00:03:48.217 --> 00:03:51.607
+So this tells you how much it
+costs before you even do it.
+
+00:03:52.137 --> 00:03:54.827
+While it renders, let's go
+over what I'm asking for.
+
+00:03:55.017 --> 00:03:58.447
+Notice where I'm asking for a
+close-up, there's no people.
+
+00:03:58.477 --> 00:04:01.417
+We're just outside on the city window.
+
+00:04:01.447 --> 00:04:08.953
+And we have some sound as well as we describe
+the lighting and the overall vibe of the shot.
+
+00:04:08.983 --> 00:04:11.533
+So, the video generation takes
+significantly longer than pictures,
+
+00:04:15.653 --> 00:04:21.023
+because we're generating multiple frames.
+We can see the progress here. Now it is done
+
+00:04:21.053 --> 00:04:23.103
+so we can go ahead and play it.
+
+00:04:32.697 --> 00:04:34.927
+So you can see here,
+this is a rough draft.
+
+00:04:35.797 --> 00:04:38.687
+You can, on the second
+play, notice the steam.
+
+00:04:39.797 --> 00:04:43.127
+Looks semi-real, however,
+it could be improved.
+
+00:04:43.337 --> 00:04:46.887
+The teapot looks good, but I think the
+steam is breaking some of the illusion.
+
+00:04:47.847 --> 00:04:55.317
+So, we can further refine this over time doing
+multiple prompt iterations by pointing out
+
+00:04:55.347 --> 00:04:56.347
+what is wrong.
+
+00:04:56.487 --> 00:05:01.917
+It's also easier to drop a picture of a teapot
+that you want to model because the picture
+
+00:05:01.947 --> 00:05:05.897
+says a thousand words. So that would be another
+way that you can improve this over time.
+
+00:05:06.650 --> 00:05:10.160
+Let's go back to the lecture.
+
+00:05:10.590 --> 00:05:12.380
+So here's how I judge a clip.
+
+00:05:12.690 --> 00:05:14.800
+One clear action that reads in a second.
+
+00:05:14.890 --> 00:05:17.500
+If you have to explain what's
+happening, it won't work in a feed.
+
+00:05:18.220 --> 00:05:23.130
+No warping, flicker, or
+melting objects in the video.
+
+00:05:23.380 --> 00:05:27.090
+Watch the edges or anything with fine
+detail like hands, text, or patterns.
+
+00:05:27.120 --> 00:05:29.070
+That's usually where problems show up.
+
+00:05:29.300 --> 00:05:31.690
+The first and last frames
+should work as cut points.
+
+00:05:31.720 --> 00:05:34.970
+If you're going to edit the clip into
+something, they need clean starts and ends.
+
+00:05:35.180 --> 00:05:36.570
+It also has to be on brand.
+
+00:05:37.060 --> 00:05:39.300
+This clip passes a lot of them.
+
+00:05:39.330 --> 00:05:47.120
+I think there are some issues with the realness
+of the teapot, there's no clipped edges, the
+
+00:05:47.150 --> 00:05:55.940
+lighting looks correct, however I think that
+the way the steam and the way the teapot is
+
+00:05:55.970 --> 00:06:01.160
+framed as well as a steam coming out
+from the top makes this clip unusable.
+
+00:06:01.210 --> 00:06:03.500
+We are going to need to go
+through multiple iterations
+
+00:06:04.117 --> 00:06:10.667
+to be a useful state. However, this is a really good
+first step because it allows us to get a mock-up,
+
+00:06:10.697 --> 00:06:13.747
+and we can continue to refine this.
+
+00:06:14.477 --> 00:06:20.067
+Water, fire and steam are hard things to
+
+00:06:20.097 --> 00:06:25.997
+animate so if we were to do this again
+some ideas to make this better could be to
+
+00:06:26.027 --> 00:06:32.197
+remove the steam entirely and maybe have it
+come out of a pot or a cup instead of the
+
+00:06:32.227 --> 00:06:32.853
+teapot itself.
+
+00:06:32.883 --> 00:06:40.893
+So now let's go to the quicker route and
+try it within the Gemini app instead of
+
+00:06:40.923 --> 00:06:42.773
+doing it via Flow.
+
+00:06:43.003 --> 00:06:47.173
+And we're going to go ahead to Create
+video and try to paste this prompt.
+
+00:06:48.823 --> 00:06:52.733
+So while it generates, here's
+a couple practical notes.
+
+00:06:52.763 --> 00:06:57.833
+Video takes way longer than images, and
+while it's working, you can't keep chatting.
+
+00:06:58.003 --> 00:07:03.453
+So if you need to make a separate
+chat to continue prompting, do that.
+
+00:07:04.263 --> 00:07:09.403
+In this prompt, we're going to create the
+gentle steam teapot again, and we're going to
+
+00:07:09.433 --> 00:07:16.220
+see the difference between the full video
+model and the quick version via Gemini.
+
+00:07:16.250 --> 00:07:20.660
+Like I said, this takes a little bit more
+time so we're gonna give it some time.
+
+00:07:22.020 --> 00:07:28.310
+So here we go. This one looks actually a
+little bit better than the video model.
+
+00:07:28.680 --> 00:07:36.930
+So in a way, the Gemini app might
+actually be better than Flow sometimes.
+
+00:07:37.160 --> 00:07:42.390
+It's good to test both ones, so this one
+gets us the zoom-in that we were looking for.
+
+00:07:42.420 --> 00:07:44.330
+The steam looks a lot more real.
+
+00:07:44.360 --> 00:07:50.030
+However, the mushroom clouds
+also look a little fake to me.
+
+00:07:50.060 --> 00:07:56.810
+There are no clipped images, but the flowers
+flowing in the pot looks pretty realistic.
+
+00:07:57.300 --> 00:08:03.750
+So I actually think that this video might be
+better, and it's important and useful to try both.
+
+00:08:04.810 --> 00:08:08.600
+One thing you could do from here is
+actually take this video, drop it into Flow,
+
+00:08:08.790 --> 00:08:11.360
+and then use this to
+create your second draft.
+
+00:08:11.487 --> 00:08:18.197
+So, one tool that I want to talk about
+before ending this lecture is Google Vids.
+
+00:08:18.427 --> 00:08:20.437
+Vids is a video editor
+in Google Workspace.
+
+00:08:20.467 --> 00:08:24.868
+It's where you assemble the clips, add text, voiceover
+music, and it turns shots into a final piece,
+
+00:08:25.078 --> 00:08:27.308
+like a product announcement
+or a short explainer.
+
+00:08:27.478 --> 00:08:30.818
+So, this is a natural tool
+to put in your workflow.
+
+00:08:30.848 --> 00:08:32.878
+The division of labor
+is very straightforward.
+
+00:08:32.928 --> 00:08:36.858
+You can use Flow to make the shots, and Vids
+or your favorite editor to tell the story,
+
+00:08:37.268 --> 00:08:41.938
+or even use Gemini and
+Vids to create your video.
+
+00:08:41.998 --> 00:08:47.158
+This way you can tell a story in a
+cohesive way and see your progress on it.
+
+00:08:47.455 --> 00:08:53.298
+So, to recap, use the Gemini app for quick
+clips, use Flow when the clips matter and
+
+00:08:53.328 --> 00:08:58.835
+need to compile them, try both, and use the
+one that looks the best, check the model picker
+
+00:08:58.865 --> 00:09:04.015
+and the credit cost before you generate, remember
+to draft cheap, finish expensive, write your
+
+00:09:04.045 --> 00:09:07.705
+prompt in five parts, subject, action,
+setting, camera, mood, and sound.
+
+00:09:07.735 --> 00:09:13.105
+And judge every clip on four things, one clear
+action, no warping, clean cut points, and on-brand.
+
+00:09:13.138 --> 00:09:17.588
+And a key takeaway from this lecture is always
+remember to draft cheap and finish expensive.

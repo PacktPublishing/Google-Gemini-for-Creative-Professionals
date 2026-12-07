@@ -1,0 +1,9 @@
+Why Gemini for creative work: copy-and-paste prompt
+Word for word from the script.
+
+(Upload your own phone photo of a plain mug of tea, or 1.4 - Mug of tea product photo (AI stand-in).png. Then send:)
+--------------------------------------------------------------------------------
+Here's a photo of my product. Suggest three visual directions for a cozy evening campaign, then create an image for direction two.
+
+(If Gemini doesn't switch to image creation on its own, open the tools menu, choose Create images, and ask for direction two.)
+If you use the AI stand-in photo, say "a sample product photo" on camera rather than "my product".

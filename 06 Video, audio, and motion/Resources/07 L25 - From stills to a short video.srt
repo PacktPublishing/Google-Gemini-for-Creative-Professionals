@@ -1,0 +1,598 @@
+1
+00:00:03,730 --> 00:00:07,530
+Now let's turn stills that we
+already made into a short video.
+
+2
+00:00:07,630 --> 00:00:12,310
+Since we already have the hero image that
+we love, we chose the light, the color,
+
+3
+00:00:12,410 --> 00:00:14,150
+the composition, and we approved it.
+
+4
+00:00:14,650 --> 00:00:18,750
+If we want to write a text prompt for the
+video and hope it matches, you're throwing
+
+5
+00:00:18,770 --> 00:00:20,410
+it all away and rolling the dice again.
+
+6
+00:00:20,770 --> 00:00:25,510
+There's a better way. Why don't we start
+with the still, and then I'll show you how
+
+7
+00:00:25,530 --> 00:00:29,750
+to turn an approved image into a short
+video and why it's much more controllable.
+
+8
+00:00:29,770 --> 00:00:33,350
+In addition, I'll show you how to
+write the motion in one sentence.
+
+9
+00:00:33,817 --> 00:00:38,317
+Here's the difference between going from
+text to video versus still to video.
+
+10
+00:00:38,857 --> 00:00:43,357
+With text to video, your model invents the
+look, the light, the colors, the framing,
+
+11
+00:00:43,397 --> 00:00:47,517
+and the product. Sometimes it's great,
+but matching an image your client already
+
+12
+00:00:47,537 --> 00:00:51,237
+approved is hard, and you'll spend more
+attempts and more credits getting close.
+
+13
+00:00:51,617 --> 00:00:55,697
+With still to video, your approved frame
+sets the look, the product, the palette,
+
+14
+00:00:55,777 --> 00:00:59,617
+and the Composition you already decided so
+your product only has to do one job and
+
+15
+00:00:59,637 --> 00:01:03,757
+that is describe the motion That's a much
+smaller ask and models are much better at
+
+16
+00:01:03,777 --> 00:01:08,700
+it. It's the same principle as the rest
+of the workflow lock What's working then
+
+17
+00:01:08,720 --> 00:01:13,897
+change one thing in this case the thing
+we're changing is time Here are the method
+
+18
+00:01:13,917 --> 00:01:19,197
+in four steps first pick the frame one
+approved hero image is simplest some tools
+
+19
+00:01:19,217 --> 00:01:23,917
+also let you start At a frame and end at
+a frame and the model creates a motion in
+
+20
+00:01:23,937 --> 00:01:28,197
+between that's great for reveals and
+transition Write the motion in one sentence,
+
+21
+00:01:28,357 --> 00:01:30,877
+what moves, how it moves,
+and what the camera does.
+
+22
+00:01:31,377 --> 00:01:35,297
+For example, steam rises slowly, the lamp
+light flickers gently, and the camera
+
+23
+00:01:35,317 --> 00:01:39,237
+pushes it in a little. If you need more
+than one sentence, the clip is probably
+
+24
+00:01:39,257 --> 00:01:43,437
+trying to do too much. Next is set the
+format, which is the aspect ratio for the
+
+25
+00:01:43,457 --> 00:01:47,837
+dimension or the destination, and a
+short length whether you want sound.
+
+26
+00:01:48,317 --> 00:01:49,497
+And last is judge and trim.
+
+27
+00:01:49,717 --> 00:01:53,717
+Look for the best usable second or two and
+make sure the start and end can be cut
+
+28
+00:01:53,737 --> 00:01:57,150
+cleanly. Here's a few
+tips on motion sentences.
+
+29
+00:01:57,950 --> 00:02:02,450
+Subtle beats dynamic, steam flickering
+light, fabric moving in a breeze leaves
+
+30
+00:02:02,470 --> 00:02:05,650
+swaying, and a slow push-in,
+these are all subtle things.
+
+31
+00:02:06,230 --> 00:02:10,210
+Big actions like a person walking across
+a room are where you'll start seeing
+
+32
+00:02:10,230 --> 00:02:11,490
+warping and strange physics.
+
+33
+00:02:12,030 --> 00:02:15,150
+For brand work, a small motion
+always looks way more premium.
+
+34
+00:02:15,640 --> 00:02:20,660
+Name the camera, locked off,
+slow push-in, gentle pan left.
+
+35
+00:02:20,680 --> 00:02:26,900
+If you don't say the model decides and might
+decide on something dramatic and so say
+
+36
+00:02:26,920 --> 00:02:32,180
+what must not move for example the tin and
+its label always stay sharp this protects
+
+37
+00:02:32,200 --> 00:02:37,203
+the most important thing in the shot now
+let's bring the hero to life we're gonna do
+
+38
+00:02:37,223 --> 00:02:42,550
+this demo in Gemini we're gonna open up
+the Night Garden that we previously have
+
+39
+00:02:42,570 --> 00:02:47,257
+already done we have the previous image
+that we already like and we're going to go
+
+40
+00:02:47,277 --> 00:02:49,617
+ahead and convert this to a video.
+
+41
+00:02:49,790 --> 00:02:53,430
+We're going to paste this prompt, steam
+rises slowly from the mug, the lamp glow
+
+42
+00:02:53,450 --> 00:02:56,810
+flickers quietly and the
+cam pushes in slightly.
+
+43
+00:02:56,943 --> 00:03:01,703
+We're going to go ahead and just do this in
+Gemini, convert this still into a video,
+
+44
+00:03:02,150 --> 00:03:07,930
+and what I'm going to do here is I'm going
+to copy this still and paste it in the
+
+45
+00:03:07,950 --> 00:03:12,143
+prompt. So this has the entire context
+window and it has a reference.
+
+46
+00:03:12,823 --> 00:03:18,023
+So we're going to go ahead and turn this
+into a video, which will take a few
+
+47
+00:03:18,043 --> 00:03:18,843
+seconds.
+
+48
+00:03:21,220 --> 00:03:25,980
+First we can see the final video pop up
+this looks really good and it's very
+
+49
+00:03:26,000 --> 00:03:31,490
+on-brand from the hero that we previously
+generated now we want to go ahead and add
+
+50
+00:03:31,510 --> 00:03:38,970
+the Fernway tea as well. So we're going
+to find the tea tin that we previously
+
+51
+00:03:38,990 --> 00:03:39,790
+created,
+
+52
+00:03:41,333 --> 00:03:44,633
+and we're going to go ahead
+and use this as a sample.
+
+53
+00:03:44,873 --> 00:03:48,573
+So we're going to paste this in and then
+we're going to paste the prompt in.
+
+54
+00:03:48,873 --> 00:03:54,393
+The Fernway tea sits on the windowsill next
+to a steaming mug, warm lamp light, the
+
+55
+00:03:54,413 --> 00:03:57,213
+camera pushes in slowly to keep the
+tin identical to the reference.
+
+56
+00:03:57,733 --> 00:04:03,693
+So now that we've provided a reference,
+the likelihood that Gemini will make
+
+57
+00:04:03,713 --> 00:04:08,653
+something up is almost zero, and we're gonna
+use a reference that we picked in order
+
+58
+00:04:08,673 --> 00:04:12,093
+to create a good video with all of this.
+
+59
+00:04:12,260 --> 00:04:16,880
+So this will take a few seconds, and the
+difference between what I'm doing here and
+
+60
+00:04:16,900 --> 00:04:20,040
+what I'm doing if I just generate
+from a text is I'm not guessing.
+
+61
+00:04:20,480 --> 00:04:25,520
+I know exactly what I'm getting, and I
+am generating something that is close to
+
+62
+00:04:25,540 --> 00:04:28,060
+ready, so I can deliver it to the client.
+
+63
+00:04:28,437 --> 00:04:34,897
+Since we are hired for the job or we're
+doing this to optimize for credits and
+
+64
+00:04:34,917 --> 00:04:39,557
+tokens, we don't want to do a bunch
+of regenerates if we can avoid it.
+
+65
+00:04:44,423 --> 00:04:47,123
+So here we can see the Fernway tea pop in.
+
+66
+00:04:47,463 --> 00:04:56,243
+It looks good. This is an example of using
+the reference images in order to get a
+
+67
+00:04:56,263 --> 00:05:00,283
+good outcome. Let's first go
+one step further with frames.
+
+68
+00:05:00,903 --> 00:05:05,363
+Some tools let you set a start and end
+frame, and the model builds a motion in
+
+69
+00:05:05,383 --> 00:05:08,703
+between. This is a useful technique for
+brand work because you control exactly where
+
+70
+00:05:08,723 --> 00:05:10,623
+the shot begins and the shot ends.
+
+71
+00:05:11,087 --> 00:05:12,387
+Think about what it unlocks.
+
+72
+00:05:12,607 --> 00:05:16,747
+You can do a before and after, a day to
+night transition, a product reveal where the
+
+73
+00:05:16,767 --> 00:05:21,447
+first frame is a dark kitchen and the last
+frame is a tin on a pool of lamp light.
+
+74
+00:05:21,947 --> 00:05:26,507
+For our campaign I like the idea of a
+dusk-to-dawn transition and we can do
+
+75
+00:05:26,527 --> 00:05:34,087
+something like that using Hero
+A at light and Hero B at night.
+
+76
+00:05:34,527 --> 00:05:36,027
+So the Prompt is really simple.
+
+77
+00:05:36,347 --> 00:05:40,187
+Just describe what the first frame shows,
+the move or transition, and what the last
+
+78
+00:05:40,207 --> 00:05:43,967
+frame reveals. For example, you could say
+something like, the sky outside slowly
+
+79
+00:05:43,987 --> 00:05:48,647
+darkens from dusk to night and more
+windows light up across the street and the
+
+80
+00:05:48,667 --> 00:05:52,567
+camera stays still. One sentence
+and the two frames do the rest.
+
+81
+00:05:52,813 --> 00:05:56,593
+Another rule when you do this is that
+the two frames need to be compatible.
+
+82
+00:05:56,833 --> 00:06:00,413
+They need to be the same scene, the same
+object, and the same angle, ideally made
+
+83
+00:06:00,433 --> 00:06:03,173
+from the same image with
+different edits like ours.
+
+84
+00:06:03,193 --> 00:06:06,553
+Let's go ahead and just see
+what this might look like.
+
+85
+00:06:06,893 --> 00:06:17,553
+We can take the same image and convert
+it to make a copy of this at sunrise.
+
+86
+00:06:22,930 --> 00:06:28,723
+We're going to paste dusk and then the
+light and we're going to add a prompt and
+
+87
+00:06:28,743 --> 00:06:38,497
+say, adapt the prompt that we already have
+and then specify the first image, dusk,
+
+88
+00:06:38,697 --> 00:06:48,347
+and the second image is the teapot at
+sunrise, transition the images from dusk to
+
+89
+00:06:48,367 --> 00:06:56,233
+sunrise. So here we asked it to generate
+a video of the transition from dusk to
+
+90
+00:06:56,253 --> 00:07:02,853
+sunrise and we asked it to slowly move
+the camera in and we keep everything else
+
+91
+00:07:02,873 --> 00:07:05,233
+identical with no other changes.
+
+92
+00:07:09,667 --> 00:07:10,567
+So let's watch this video.
+
+93
+00:07:14,087 --> 00:07:18,987
+So you can see here that there is some issue
+with the background because they're not
+
+94
+00:07:19,007 --> 00:07:23,747
+quite a hundred percent the same so the
+transition was a little bit jarring.
+
+95
+00:07:23,917 --> 00:07:29,057
+Here what we could have done is make sure
+that the background doesn't change but
+
+96
+00:07:29,077 --> 00:07:32,197
+other than that, the second half
+of the clip looks really good.
+
+97
+00:07:32,737 --> 00:07:36,157
+So we can make small edits and tweak it.
+
+98
+00:07:36,297 --> 00:07:39,737
+So if we were to change this, and I'm not
+going to send this prompt, I'm going to
+
+99
+00:07:39,757 --> 00:07:44,277
+say something like this,
+the transition looks good.
+
+100
+00:07:44,997 --> 00:07:52,297
+Don't change that. Only change the
+buildings in the background to make it look
+
+101
+00:07:52,317 --> 00:07:57,977
+consistent. And as we keep prompting and
+keep slowly making changes, we can get
+
+102
+00:07:57,997 --> 00:07:59,417
+closer to a final product.
+
+103
+00:07:59,573 --> 00:08:01,593
+So now we have to make a
+few practical decisions.
+
+104
+00:08:01,783 --> 00:08:05,783
+We need to understand the aspect
+ratio, length, and sound.
+
+105
+00:08:06,383 --> 00:08:10,023
+So generating in the ratio we
+want to publish is easier.
+
+106
+00:08:10,223 --> 00:08:15,463
+It's much easier to generate it in the
+correct format first than try to crop it
+
+107
+00:08:15,483 --> 00:08:19,623
+later. Don't count on cropping a landscape
+clip, it usually ends up poorly.
+
+108
+00:08:20,403 --> 00:08:23,163
+Keeping a video short is fine.
+
+109
+00:08:23,343 --> 00:08:27,363
+A few seconds can loop on a website
+or be cut together with longer shots.
+
+110
+00:08:27,623 --> 00:08:30,003
+Long AI clips are usually
+when quality drops.
+
+111
+00:08:30,563 --> 00:08:34,823
+And lastly sound. You can ask for ambiance
+or keep it silent and add to your music
+
+112
+00:08:34,843 --> 00:08:38,017
+and voiceover later. So when
+is a clip good enough to edit?
+
+113
+00:08:38,477 --> 00:08:41,777
+Usually when there's one
+clean usable second or more.
+
+114
+00:08:42,297 --> 00:08:47,597
+The product and brand details survive the
+motion and the start and end can be cut or
+
+115
+00:08:47,617 --> 00:08:52,717
+looped properly. If it passes all three,
+stop generating and start editing, that's
+
+116
+00:08:52,737 --> 00:08:54,277
+the done-when test for motion.
+
+117
+00:08:54,683 --> 00:08:58,933
+To recap, start from an approved still and
+not a blank prompt, write the motion in
+
+118
+00:08:58,953 --> 00:09:00,553
+one sentence and keep the motion subtle.
+
+119
+00:09:01,073 --> 00:09:04,493
+Name the camera when you record it
+and say when you must stay still.
+
+120
+00:09:04,973 --> 00:09:09,013
+Use frames to animate a specific image and
+references to keep a product consistent
+
+121
+00:09:09,033 --> 00:09:11,953
+and stop when you have a
+clean on-brand second or two.
+
+122
+00:09:12,493 --> 00:09:17,053
+If there is one key takeaway from this,
+take away this, start from the still and
+
+123
+00:09:17,073 --> 00:09:21,573
+then write the motion. Lock the look with
+an approved frame and your prompt only has
+
+124
+00:09:21,593 --> 00:09:22,833
+to describe what moves.

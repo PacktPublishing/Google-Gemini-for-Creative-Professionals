@@ -1,0 +1,22 @@
+A framework for powerful prompts: copy-and-paste prompt
+Word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Use a FRESH chat. Upload "Fernway Tea Co brand note.pdf" (in this folder) first, then paste and send.
+
+================================================================================
+The checklist prompt
+(When it answers, scroll through the short audience reasoning first, then the concept table.)
+--------------------------------------------------------------------------------
+You are a senior creative strategist.
+Read the attached brand note for Fernway Tea Co.
+Tone: warm, unhurried, a little poetic, never clinical.
+Rules: no health or sleep claims; avoid "hustle" and "grind"; each concept must work on Instagram, email, and a landing page.
+First, in three sentences, describe what this audience feels at 9 p.m. on a weeknight.
+Then propose six distinct campaign concepts for Night Garden.
+Format: a table with columns for concept name, one-line idea, and a sample headline.
+
+================================================================================
+Optional, only if you want to show the "starter line" trick from slide 3 on screen (not in the spoken demo):
+--------------------------------------------------------------------------------
+Write one more concept in the same table format. Start it exactly like this and continue:
+Concept seven: the feeling is

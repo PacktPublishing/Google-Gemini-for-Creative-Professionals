@@ -1,0 +1,189 @@
+1
+00:00:03,870 --> 00:00:05,810
+When most people use AI for creative work,
+
+2
+00:00:05,830 --> 00:00:07,990
+they type one prompt,
+take the first answer,
+
+3
+00:00:08,010 --> 00:00:10,890
+maybe hit regenerate a few times,
+and ship whatever looks okay.
+
+4
+00:00:10,910 --> 00:00:11,970
+And it shows.
+
+5
+00:00:11,990 --> 00:00:13,610
+The work looks like everyone else's,
+
+6
+00:00:13,630 --> 00:00:15,220
+because it is everyone else's.
+
+7
+00:00:15,750 --> 00:00:17,010
+Professionals work differently.
+
+8
+00:00:17,400 --> 00:00:21,610
+Hi, I'm Justin. I teach AI
+for creative work on Udemy,
+
+9
+00:00:21,850 --> 00:00:25,710
+and in this course we'll use Google Gemini
+the way a professional does.
+
+10
+00:00:26,030 --> 00:00:28,830
+We'll start from a real brief
+from a made-up tea brand,
+
+11
+00:00:29,050 --> 00:00:33,170
+Night Garden by Fernway Tea Co., and take
+it all the way to a finished campaign.
+
+12
+00:00:33,730 --> 00:00:36,390
+The course has seven sections.
+
+13
+00:00:36,770 --> 00:00:40,730
+We get set up in Gemini,
+generate and iterate concepts,
+
+14
+00:00:40,930 --> 00:00:42,750
+then write and refine content.
+
+15
+00:00:43,330 --> 00:00:46,350
+Next comes visual assets,
+images, and infographics.
+
+16
+00:00:47,090 --> 00:00:49,190
+Then video, audio and motion.
+
+17
+00:00:49,390 --> 00:00:53,330
+After, we expand the workflow
+across Google tools,
+
+18
+00:00:53,350 --> 00:00:56,410
+and we finish with a capstone
+and responsible use.
+
+19
+00:00:56,900 --> 00:00:58,936
+For creatives, this is a pretty big deal
+
+20
+00:00:58,956 --> 00:01:00,890
+because so much of our work is visual.
+
+21
+00:01:01,450 --> 00:01:03,235
+The first generation is raw material.
+
+22
+00:01:03,255 --> 00:01:04,260
+The work is the loop.
+
+23
+00:01:04,900 --> 00:01:08,183
+If you hit regenerate, you're
+throwing away the good sentence.
+
+24
+00:01:08,850 --> 00:01:11,092
+You can write a headline,
+generate an image for it,
+
+25
+00:01:11,112 --> 00:01:13,444
+edit that image, and then
+turn it into a short video,
+
+26
+00:01:13,464 --> 00:01:14,730
+all inside of Google's tools.
+
+27
+00:01:15,150 --> 00:01:16,745
+For brand work, a small motion
+
+28
+00:01:16,765 --> 00:01:18,360
+always looks way more premium.
+
+29
+00:01:19,450 --> 00:01:21,269
+The kettle knows the day is done.
+
+30
+00:01:21,289 --> 00:01:22,272
+Ten quiet minutes.
+
+31
+00:01:22,292 --> 00:01:24,000
+Night Garden by Fernway Tea Co.
+
+32
+00:01:25,260 --> 00:01:26,662
+So for creatives, this
+is a communication tool,
+
+33
+00:01:26,682 --> 00:01:29,308
+because it allows you to
+show a client what you mean
+
+34
+00:01:29,328 --> 00:01:31,500
+in minutes instead of describing it.
+
+35
+00:01:32,000 --> 00:01:33,465
+Saved instructions compound.
+
+36
+00:01:33,485 --> 00:01:36,170
+You write the rules once
+and reuse them everywhere.
+
+37
+00:01:36,650 --> 00:01:37,929
+Prompt is the easy part.
+
+38
+00:01:37,949 --> 00:01:40,040
+Shipping it under your name is the job.
+
+39
+00:01:40,600 --> 00:01:41,658
+And the sign-off.
+
+40
+00:01:41,678 --> 00:01:44,132
+A real person who answers for the work.
+
+41
+00:01:44,152 --> 00:01:44,830
+That's you.
+
+42
+00:01:45,540 --> 00:01:49,540
+By the end you will have one brief
+turned into a full creative package
+
+43
+00:01:49,560 --> 00:01:51,400
+you'd be proud to hand a client.
+

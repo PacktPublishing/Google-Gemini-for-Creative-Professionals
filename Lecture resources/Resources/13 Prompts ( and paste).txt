@@ -1,0 +1,30 @@
+Drafting copy in Gemini: copy-and-paste prompts
+All prompts are word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Use the "Course project" chat. If it isn't available, start a new chat, upload "Night Garden one-page brief.pdf",
+and paste "Night Garden locked concept summary.txt" before you record. Send the three prompts one after another.
+
+================================================================================
+1. Instagram caption
+--------------------------------------------------------------------------------
+Concept: The Ten-Minute Garden, ten quiet minutes to close the day gently.
+Content type: Instagram caption.
+Rules: hook in the first line, under 40 words, one soft call to action, no health or sleep claims.
+Give me three options.
+
+
+2. Blog post opener
+--------------------------------------------------------------------------------
+Same concept. Content type: blog post opener for an article called "How to build a ten-minute evening ritual."
+Rules: open with a small, specific scene, then state the point in one sentence. Under 90 words. Give me two options.
+
+
+3. Ad headlines
+--------------------------------------------------------------------------------
+Same concept. Content type: ad headlines for a social ad.
+Rules: under eight words, one clear benefit, no exclamation marks. Give me six.
+
+
+4. Optional follow-up (the script mentions this kind of revision)
+--------------------------------------------------------------------------------
+Option two, but make the hook a question.

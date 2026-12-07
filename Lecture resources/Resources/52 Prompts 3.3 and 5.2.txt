@@ -1,0 +1,80 @@
+Lecture 3.3 and 5.2 — copy-and-paste prompts
+Google Gemini for Creative Professionals (Udemy draft 7448521)
+
+All prompts below are taken word for word from the lecture notes. Use them with the matching demo files:
+  3.3 - Messy blog intro (demo draft).pdf
+  5.2 - Still-to-motion prompt sheet.pdf
+
+
+================================================================================
+LECTURE 3.3  ·  Revise, don't regenerate
+================================================================================
+
+Put the draft into Canvas (Gemini demo)
+--------------------------------------------------------------------------------
+Put this draft into a Canvas document without changing a word.
+
+
+Put the draft into canvas (ChatGPT demo)
+--------------------------------------------------------------------------------
+Put this draft into canvas without changing a word.
+
+
+Markup prompt (same in both demos)
+--------------------------------------------------------------------------------
+Here is my markup of this draft.
+Keep: the opening line about the kettle, and the phrase "ten quiet minutes."
+Change: paragraph two is too long and sounds clinical.
+Cut: the last sentence, it's a generic summary.
+Check: the statistic about "73 percent of professionals."
+Make only these changes. Do not touch anything I marked as keep.
+
+
+Softer call to action (highlight the new last sentence first)
+--------------------------------------------------------------------------------
+Make this a softer call to action, under 15 words.
+
+
+Fact-check prompt
+--------------------------------------------------------------------------------
+List every claim, name, and number in this draft, and tell me whether each one is supported by a source you can name.
+Flag anything you can't verify.
+
+
+================================================================================
+LECTURE 5.2  ·  From stills to a short video
+================================================================================
+
+Flow frames motion prompt
+(Upload Hero A2 from lecture 4.3. In Flow, choose Video, then Frames, and drag Hero A2 onto "Add start frame.")
+--------------------------------------------------------------------------------
+Steam rises slowly from the mug and catches the lamp light, the lamp glow flickers very gently, and the camera pushes in slightly toward the windowsill. The teapot, mug, and window stay still and sharp. Quiet room ambience, no music.
+
+
+Flow ingredients prompt
+(Choose Ingredients instead of Frames, and add the tea tin product photo as an ingredient.)
+--------------------------------------------------------------------------------
+The Fernway tin sits on the windowsill next to a steaming mug at dusk, warm lamp light, the camera slowly pushes in. Keep the tin and its label identical to the reference.
+
+
+ChatGPT GIF prompt
+(Upload Hero A2. Use ChatGPT's current image tool.)
+--------------------------------------------------------------------------------
+Turn this image into a short looping animated GIF. Only the steam rises and the lamp light flickers gently. Everything else stays perfectly still. Keep the colors and composition exactly the same.
+
+
+Dusk-to-night start/end frame prompt
+(First frame: Hero A, at dusk. Last frame: the later-at-night variation from lecture 4.1.)
+--------------------------------------------------------------------------------
+the sky outside slowly darkens from dusk to night, more windows light up across the street, the camera stays still.
+
+
+One-sentence motion formula
+--------------------------------------------------------------------------------
+Motion, camera, what stays still, format.
+Write the motion in one sentence: what moves and how it moves, what the camera does, what must stay still, and the format (aspect ratio, length, and sound).
+
+
+Done-when test
+--------------------------------------------------------------------------------
+A clip is good enough to take into an editor when it has at least one clean, usable second; when the product and brand details survive the motion, with the label still readable and the colors still right; and when the start and end can be cut or looped without a jump. If it passes those three, stop generating and start editing.

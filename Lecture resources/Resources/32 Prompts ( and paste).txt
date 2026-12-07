@@ -1,0 +1,47 @@
+Short social motion: GIFs, vertical, and Vids: copy-and-paste prompts
+Prompts marked SCRIPT are word for word from the script. PRE-BUILD prompts make the inputs you need before recording.
+Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+================================================================================
+PRE-BUILD: two vertical 9:16 clips in Flow (make these before you record)
+================================================================================
+Clip 1: the tin on the kitchen counter
+(Start frame: the 9:16 vertical tin-on-counter still from your Gemini chat. In Flow: Video, Frames, add it as the start frame, 9:16, one output.)
+--------------------------------------------------------------------------------
+Steam starts to rise from the kettle behind the tin and catches the dusk light, and the camera pushes in very slowly toward the tin. The tin and its label stay still and sharp. Vertical 9:16. Quiet room ambience, no music.
+
+Clip 2: the windowsill, vertical
+(Start frame: Hero A2 from your Gemini chat. If Flow asks to crop, choose 9:16 and keep the mug in the middle of the frame. Better: first make a vertical still with the prompt below, then animate that.)
+--------------------------------------------------------------------------------
+Make a 9:16 vertical version of this image for stories. Keep the mug, the steam, the windowsill, the light, and the colors exactly the same. Keep the mug in the middle of the frame, with calm space at the top and bottom for captions.
+
+Then animate the vertical still:
+--------------------------------------------------------------------------------
+Steam rises slowly from the mug and catches the lamp light, and the camera stays still. The mug and window stay still and sharp. Vertical 9:16. Quiet room ambience, no music.
+
+Music bed: the MP3 you downloaded in the 5.3 recording.
+
+
+================================================================================
+1. GIF from the hero image  [SCRIPT]
+(Create video, choose GIF in the format picker if offered. Upload Hero A2, then send:)
+--------------------------------------------------------------------------------
+Make a looping GIF from this image: only the steam rises and the lamp glow pulses softly. Everything else stays perfectly still. The loop should feel seamless.
+
+On-screen caption during the GIF demo:
+--------------------------------------------------------------------------------
+GIFs: rolling out in select countries; plan requirements vary.
+
+Fallback if GIFs aren't available: make a short clip in Flow, trim it to a few seconds, and export it as a loop in your editor.
+
+
+================================================================================
+2. Vids social cut  [SCRIPT]
+(New blank video in Vids, vertical format if available. Two vertical clips, the music bed under them, then:)
+--------------------------------------------------------------------------------
+Caption:   Ten quiet minutes.
+End card:  Night Garden by Fernway Tea Co.
+(5.4 - End card 9x16 (Night Garden).png is ready to drop in as the last scene.)
+
+15-second structure from the script: 0-2 s hook (steaming cup in evening light) / middle: one idea, ten quiet minutes, shown not told / last 2-3 s: end card with brand, tagline, and where to find it.
+Watch the result on a phone before you share it.

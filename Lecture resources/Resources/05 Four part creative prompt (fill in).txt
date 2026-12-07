@@ -1,0 +1,19 @@
+Four-part creative prompt: fill-in template
+Copy this into a note, fill in the blanks, and paste it into any chat.
+
+Task: ______________________________ (what you want made, and how many options)
+Context: This is for ____________, who needs to feel ____________, so they'll ____________.
+Brand / product: ______________________________
+Constraints: length ________; tone ________; never say ________; must include ________
+Format: ______________________________ (numbered list, table, one paragraph per option)
+
+Example (fictional brand):
+Task: five taglines for Night Garden, a caffeine-free evening herbal tea from Fernway Tea Co.
+Context: This is for busy professionals, who need to feel like the day is finally over, so they'll try a calmer evening ritual.
+Constraints: under eight words each, warm and unhurried, no health or sleep claims, never "hustle" or "grind".
+Format: a numbered list, each with a one-line rationale.
+
+When it misses, fix the missing part:
+  Too generic?  Add context about the audience.
+  Wrong tone?   Paste one sentence that sounds right and say "more like this."
+  Too long?     Give a hard number ("under eight words", not "short").

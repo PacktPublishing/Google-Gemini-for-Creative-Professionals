@@ -1,0 +1,377 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:05.260
+Stop asking which model is the best and
+ask which tool is right for the asset.
+
+00:00:05.660 --> 00:00:08.180
+I get asked, what is the best AI tool?
+
+00:00:08.620 --> 00:00:12.500
+And all the time it's a fair question
+and has no meaningful answer.
+
+00:00:12.820 --> 00:00:16.880
+The best tool for a typography-heavy quote
+card is not the best tool for a cinematic
+
+00:00:16.900 --> 00:00:21.020
+video clip. And neither is the best tool
+for a client who needs strict commercial
+
+00:00:21.040 --> 00:00:24.800
+terms. And whatever I name today will
+probably be overtaken in a few months.
+
+00:00:25.020 --> 00:00:26.560
+So in this lecture, I'm not
+going to crown a winner.
+
+00:00:26.580 --> 00:00:30.140
+I'm going to give you a way to choose
+that will still work next year.
+
+00:00:30.720 --> 00:00:32.760
+Five questions to ask yourself.
+
+00:00:32.980 --> 00:00:35.820
+The job, what asset are you
+making and for which channels?
+
+00:00:35.860 --> 00:00:39.200
+A hero, a six-second clip.
+These are all different examples.
+
+00:00:39.480 --> 00:00:41.660
+Control, how exactly does it need to be?
+
+00:00:41.960 --> 00:00:44.180
+Rough concept or a
+pixel-perfect brand layout.
+
+00:00:44.680 --> 00:00:48.520
+Consistency. Is it a one-off or part of a
+set where the same product or character has
+
+00:00:48.540 --> 00:00:54.020
+to reappear again and again? Terms, what
+does the plan allow for commercial use and
+
+00:00:54.040 --> 00:00:56.160
+what does your client contract require?
+
+00:00:56.460 --> 00:00:59.980
+Some clients specify tools,
+some ban certain ones.
+
+00:01:00.000 --> 00:01:01.820
+Read before you choose.
+
+00:01:02.900 --> 00:01:06.680
+And time. Do you need a draft in 10
+minutes or polish a final for a launch?
+
+00:01:07.060 --> 00:01:09.580
+Answer those five and the
+choice usually makes itself.
+
+00:01:10.440 --> 00:01:12.880
+Here's how I map the landscape right now.
+
+00:01:14.220 --> 00:01:18.940
+By job, not by brand. For stills, there
+are chat-native tools like Gemini with Nano
+
+00:01:18.960 --> 00:01:21.060
+Banana and ChatGPT Image Tool.
+
+00:01:21.220 --> 00:01:24.580
+They're great when you want to brainstorm,
+generate and edit in a conversation.
+
+00:01:25.020 --> 00:01:27.440
+With your brief right there,
+then there are specialists.
+
+00:01:28.140 --> 00:01:32.440
+Midjourney is known for strong distinctive
+styles and is popular for exploring a look.
+
+00:01:32.940 --> 00:01:38.640
+Adobe Firefly lives inside Adobe apps
+and matters if your team already works
+
+00:01:38.660 --> 00:01:43.340
+in Photoshop or Illustrator. And Adobe and
+Google have announced a partnership that
+
+00:01:43.360 --> 00:01:45.700
+brings Google models
+into Adobe apps as well.
+
+00:01:46.020 --> 00:01:47.500
+And finally, there's a finish.
+
+00:01:47.980 --> 00:01:52.600
+A design tool for exact type,
+exact layout and print-ready files.
+
+00:01:53.840 --> 00:01:58.920
+For motion, the Gemini app can make
+short clips and in some countries GIFs.
+
+00:01:59.140 --> 00:02:03.540
+Flow is Google's dedicated video studio with
+more control over frames, references and
+
+00:02:03.560 --> 00:02:08.300
+extending shots. And to assemble and finish,
+you'll use Google Vids or a proper video
+
+00:02:08.320 --> 00:02:13.680
+editor. On the ChatGPT side, at the time
+I'm recording, ChatGPT makes animated GIFs,
+
+00:02:13.700 --> 00:02:15.260
+but it doesn't generate full video clips.
+
+00:02:15.660 --> 00:02:17.500
+So for full video,
+you'll need a dedicated tool.
+
+00:02:18.080 --> 00:02:22.320
+Things change fast, so check before you
+plan a campaign around any one tool.
+
+00:02:23.420 --> 00:02:26.360
+Let's apply the five questions to Job one,
+
+00:02:27.100 --> 00:02:30.800
+a typography-heavy quote card, short
+text and one channel, a draft today.
+
+00:02:31.440 --> 00:02:35.500
+A chat-native image tool is perfect with
+the readable text method from lecture 4.2.
+
+00:02:36.140 --> 00:02:41.280
+If the text gets long or needs exact
+brand fonts, finish in a design tool.
+
+00:02:42.020 --> 00:02:45.080
+Job two, a character-consistent
+campaign still.
+
+00:02:45.800 --> 00:02:49.100
+This is about consistency, and so you want
+a tool which you can upload references and
+
+00:02:49.120 --> 00:02:52.340
+edit in conversation, which is exactly
+what we did in the last lecture.
+
+00:02:52.640 --> 00:02:56.140
+Job three, a six-second social clip.
+
+00:02:56.400 --> 00:02:57.780
+Here you want motion control.
+
+00:02:58.340 --> 00:03:02.880
+Start from an approved still and then move
+to a video tool like Flow where you can set
+
+00:03:02.900 --> 00:03:05.440
+the first frame and keep
+the product consistent.
+
+00:03:05.660 --> 00:03:07.400
+We'll do exactly this in section 5.
+
+00:03:09.120 --> 00:03:12.340
+Now let's run one job quickly
+to see the decisions in action.
+
+00:03:15.960 --> 00:03:21.160
+So here we go. We create a new chat,
+and we're going to paste in a
+
+00:03:21.180 --> 00:03:23.420
+request.
+
+00:03:24.620 --> 00:03:29.300
+Create a one by one square quote card,
+exact text, nothing else, Ten quiet minutes.
+
+00:03:29.320 --> 00:03:30.560
+No notifications invited.
+
+00:03:31.360 --> 00:03:34.140
+Here's a card. Every letter
+checks out, and now the decision.
+
+00:03:34.340 --> 00:03:38.520
+It's a social post. The text is short,
+and there's no legal copy, so I can ship it
+
+00:03:38.540 --> 00:03:42.380
+from here. If there was a printed menu
+board with prices, I'd export the background
+
+00:03:42.400 --> 00:03:45.040
+without text and finish
+it in a design tool.
+
+00:03:45.680 --> 00:03:48.260
+Same asset type, different
+jobs, different tool.
+
+00:03:48.680 --> 00:03:49.680
+Notice how fast that decision was.
+
+00:03:49.800 --> 00:03:54.240
+I didn't compare five tools, I asked the
+five questions, and the answer was obvious.
+
+00:03:54.840 --> 00:03:56.240
+That's the point of having a framework.
+
+00:03:56.520 --> 00:03:58.660
+Most of the time it saves
+you from overthinking.
+
+00:03:59.680 --> 00:04:03.520
+New tools arrive every month and every
+one of them has an impressive demo reel.
+
+00:04:03.760 --> 00:04:06.720
+So how do you decide whether a tool
+deserves a place in your workflow?
+
+00:04:07.080 --> 00:04:11.180
+Here's a test I use. Pick one real asset
+from a current project, not a fantasy prompt.
+
+00:04:11.200 --> 00:04:14.360
+Something you actually need to make,
+and run the same brief and the same prompt
+
+00:04:14.380 --> 00:04:15.680
+through each tool you're considering.
+
+00:04:16.140 --> 00:04:19.820
+Then judge results against the brief and use
+the three critique questions from section
+
+00:04:19.840 --> 00:04:21.360
+two. On brief,
+
+00:04:22.240 --> 00:04:26.000
+distinctive, producible.
+Not against the tool's marketing.
+
+00:04:26.360 --> 00:04:27.960
+And write down three practical things.
+
+00:04:28.380 --> 00:04:30.780
+What do the terms say about the
+commercial use on your plan?
+
+00:04:30.880 --> 00:04:33.080
+What does it cost per month or per asset?
+
+00:04:33.240 --> 00:04:36.620
+And how long does it take you to get to
+something usable, including all the retries?
+
+00:04:37.160 --> 00:04:41.180
+A tool that makes a gorgeous image in one
+out of ten tries can easily be slower than a
+
+00:04:41.200 --> 00:04:44.040
+plainer tool that gets it
+right on the second try.
+
+00:04:44.400 --> 00:04:48.700
+Do it once with a real asset, and you'll
+know more than any review or comparison video
+
+00:04:48.720 --> 00:04:50.360
+can tell you, including this one.
+
+00:04:51.760 --> 00:04:54.400
+Finally, when should you
+leave the tool you started in?
+
+00:04:54.560 --> 00:04:55.360
+Here are my signals.
+
+00:04:56.600 --> 00:04:59.420
+You're fighting the tool for the
+third time on the same detail.
+
+00:04:59.580 --> 00:05:01.960
+That's your cue. Switch
+tools or finish by hand.
+
+00:05:02.620 --> 00:05:05.580
+The tool needs exact type,
+layout, or brand templates.
+
+00:05:05.980 --> 00:05:06.980
+That's design-tool territory.
+
+00:05:07.000 --> 00:05:10.520
+You need longer motion,
+sound design, or real editing.
+
+00:05:10.740 --> 00:05:14.680
+That's a video editor. Or the client's
+terms require a specific tool or license.
+
+00:05:15.020 --> 00:05:17.860
+That's the direction, then the decision
+is made for you, and that's fine.
+
+00:05:18.400 --> 00:05:19.740
+Leaving a tool isn't a failure.
+
+00:05:20.120 --> 00:05:21.960
+Professionals use the
+right tools for each step.
+
+00:05:22.840 --> 00:05:25.000
+So to recap, there's no best tool.
+
+00:05:25.180 --> 00:05:26.620
+Only the right tool for the asset.
+
+00:05:27.080 --> 00:05:31.020
+Ask five questions: job, control,
+consistency, terms, and time.
+
+00:05:31.440 --> 00:05:34.860
+Use chat-native tools to draft and
+edit with your brief in context.
+
+00:05:35.380 --> 00:05:38.560
+Use specialists and design tools for
+distinctive styles and exact finishes.
+
+00:05:38.940 --> 00:05:40.680
+And when you're fighting a tool, leave it.
+
+00:05:41.020 --> 00:05:45.280
+There's a one-page chooser checklist in
+the resources, print it and keep it next to
+
+00:05:45.300 --> 00:05:46.000
+your desk.
+
+00:05:47.280 --> 00:05:51.840
+Next, a short case study. We'll take a
+look at how Coca-Cola used generative AI in
+
+00:05:51.860 --> 00:05:53.820
+its campaigns and what
+changed over the years.
+

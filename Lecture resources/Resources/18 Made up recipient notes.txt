@@ -1,0 +1,17 @@
+Made-up recipient notes for the outreach demo
+Fictional. The cafe has no name on purpose, so nothing on screen points at a real business. No real people, emails, or phone numbers.
+
+The recipient: the owner of an independent neighborhood cafe that stays open until 9 p.m.
+
+Personal details you can use in prompt 2 (pick one):
+
+1. (used in the script)
+They recently started a board-game night on Fridays that runs until 9.
+
+2. (spare)
+Their chalkboard menu added a "late and cozy" section for drinks after 7 p.m.
+
+3. (spare)
+They host a monthly open-mic night and mentioned that customers ask for warm drinks that aren't coffee.
+
+Reminder: in real outreach, the detail has to be true and something you actually know. Never invent one.

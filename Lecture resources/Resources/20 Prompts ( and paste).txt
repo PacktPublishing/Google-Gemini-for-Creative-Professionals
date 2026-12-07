@@ -1,0 +1,25 @@
+Sales emails and outreach: copy-and-paste prompts
+Word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos. The cafe is made up and unnamed.
+
+Use the "Course project" chat or a new chat. The first prompt carries its own context. Send all three in the same chat, in order.
+
+================================================================================
+1. The outreach prompt
+(When it answers, read the shorter of the two emails aloud.)
+--------------------------------------------------------------------------------
+Write a short outreach email from Fernway Tea Co. to the owner of an independent neighborhood cafe that stays open until 9 p.m.
+Reason: we're launching Night Garden, a caffeine-free evening tea, and evening customers often ask for something without caffeine.
+Ask: would they like a free sample box for their staff to taste?
+Rules: under 120 words, friendly and plain, no hype, no health claims.
+Give me two versions with different subject lines.
+
+================================================================================
+2. The personalize prompt
+--------------------------------------------------------------------------------
+Personalize the first line of version one using this detail: they recently started a board-game night on Fridays that runs until 9.
+Change nothing else.
+
+================================================================================
+3. The follow-up prompt
+--------------------------------------------------------------------------------
+Write a two-line follow-up for one week later that adds one new detail and doesn't guilt-trip.

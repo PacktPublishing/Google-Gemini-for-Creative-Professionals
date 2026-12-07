@@ -1,0 +1,31 @@
+Website and landing-page copy: copy-and-paste prompts
+Word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Use the "Course project" chat. If it's gone, start a new chat, upload "Night Garden one-page brief.pdf", and paste "Night Garden locked concept summary.txt" first.
+
+================================================================================
+1. The hero prompt
+--------------------------------------------------------------------------------
+Write three hero sections for the Night Garden landing page, based on our locked concept, The Ten-Minute Garden.
+Each set: a headline under 10 words, a subhead under 25 words that says what it is and who it's for, and a call-to-action button label under 4 words.
+No health or sleep claims.
+
+================================================================================
+2. Pick one
+--------------------------------------------------------------------------------
+Use set two.
+
+================================================================================
+3. The consistency prompt
+(Read out whatever it flags. If it's clean, say "Clean pass. That's what we want.")
+--------------------------------------------------------------------------------
+Check set two against our brief and locked concept.
+Does the headline match the concept? Is the subhead plain and clear? Does the CTA say what happens on click? Does anything break a brand rule?
+List issues only, then suggest the smallest fix for each.
+
+================================================================================
+4. The Canvas mock-up
+(Open the tools menu, Upload & tools, select Canvas, then send. Scroll the preview once. No share link.)
+--------------------------------------------------------------------------------
+Mock up the first screen of the Night Garden landing page using set two, with the fixes.
+Simple and clean: deep green and moonlight cream, a gray box where the hero image will go, and one button.

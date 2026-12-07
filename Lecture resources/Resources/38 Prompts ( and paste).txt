@@ -1,0 +1,33 @@
+Research and source-grounded drafts: copy-and-paste prompts
+Word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Go to notebook.google.com. Create a notebook called "Night Garden research". Add the three PDFs from this folder:
+  6.1 - Customer survey summary (made up).pdf
+  6.1 - Night Garden product sheet.pdf
+  6.1 - Evening routines trend note (made up).pdf
+Wait for all three sources to load, then type in the notebook chat.
+
+================================================================================
+1. The grounded question
+(When it answers, click one citation marker to jump to the source passage.)
+--------------------------------------------------------------------------------
+Based only on these sources, what do our customers say they want from an evening drink? Quote them, and tell me which source each quote comes from.
+
+================================================================================
+2. The "say so" follow-up
+(None of the sources mention price, so it should say so.)
+--------------------------------------------------------------------------------
+What do these sources say about caffeine, price, and when people drink tea in the evening? If the sources don't cover something, say so.
+
+================================================================================
+3. Make me a site
+(Only if it's available on the demo account. Open the result in a new tab and scroll once. No public share link.)
+--------------------------------------------------------------------------------
+make me a site that explains our customer research to a new designer joining the project, with three key findings and quotes.
+
+Fallback if "make me a site" isn't there: in the Studio panel, show the Audio Overview option (formats: Deep Dive, Brief, Critique, Debate). Don't wait for it to finish on camera.
+
+================================================================================
+Optional, not in the spoken script (for slide 5, if you want to show it):
+--------------------------------------------------------------------------------
+Using only these sources, suggest five headline ideas for Night Garden built from the exact phrases customers use. Cite the source for each phrase. No sleep or health claims.

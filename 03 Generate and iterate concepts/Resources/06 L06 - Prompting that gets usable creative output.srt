@@ -1,0 +1,316 @@
+1
+00:00:02,750 --> 00:00:06,470
+Start with a confession. Most bad
+AI output is a prompting problem.
+
+2
+00:00:06,830 --> 00:00:08,230
+Not always, but most of the time.
+
+3
+00:00:08,690 --> 00:00:13,990
+When you ask for a tagline for my tea brand,
+you get the most average tagline on the
+
+4
+00:00:14,010 --> 00:00:16,030
+internet because you gave
+it nothing to work with.
+
+5
+00:00:16,450 --> 00:00:20,090
+In this lecture, I'll show you four
+parts every creative prompt should have.
+
+6
+00:00:20,470 --> 00:00:23,650
+And once you have these, your first drafts
+get dramatically better and everything
+
+7
+00:00:23,670 --> 00:00:25,010
+else you make builds on them.
+
+8
+00:00:25,200 --> 00:00:28,260
+Here are the four parts. The
+task is what you make of it.
+
+9
+00:00:28,480 --> 00:00:32,600
+Be specific, not just write
+something, but write five taglines.
+
+10
+00:00:33,240 --> 00:00:36,600
+Asking for several options is the
+best, easiest upgrade you can make.
+
+11
+00:00:37,200 --> 00:00:39,040
+The context is who it's for and why.
+
+12
+00:00:39,580 --> 00:00:41,020
+What's the brand? Who's the audience?
+
+13
+00:00:41,360 --> 00:00:42,420
+What's the goal of this piece?
+
+14
+00:00:42,960 --> 00:00:45,860
+Gemini can't read your mind, but
+it's good at using what you tell it.
+
+15
+00:00:46,320 --> 00:00:48,540
+A good way to find the context
+is to finish the sentence.
+
+16
+00:00:49,180 --> 00:00:52,740
+This is for blank, who needs to
+feel blank, so they'll blank.
+
+17
+00:00:53,060 --> 00:00:57,000
+For our project that might be, this is for
+busy professionals who need to feel like
+
+18
+00:00:57,020 --> 00:01:00,600
+the day is finally over, so they'll
+try a calmer evening ritual.
+
+19
+00:01:00,860 --> 00:01:02,560
+That one sentence does a lot of work.
+
+20
+00:01:03,110 --> 00:01:03,950
+Constraints are the rules.
+
+21
+00:01:04,570 --> 00:01:07,490
+Maximum length, tone, words
+you never want to see.
+
+22
+00:01:08,010 --> 00:01:09,110
+Things that must be included.
+
+23
+00:01:09,650 --> 00:01:14,130
+Constraints sound limiting, but they're
+what make the output specific instead of
+
+24
+00:01:14,150 --> 00:01:17,130
+generic. And format is how
+you want the answer laid out.
+
+25
+00:01:17,370 --> 00:01:21,290
+For example, a numbered list, a
+table, a short paragraph per option.
+
+26
+00:01:21,830 --> 00:01:25,290
+Format makes the output easier to scan,
+compare, and paste into your work.
+
+27
+00:01:25,830 --> 00:01:29,650
+You don't have to label the four parts every
+time, and you don't need fancy wording.
+
+28
+00:01:30,210 --> 00:01:34,810
+Plain English works great, and point
+is, each part answers the question.
+
+29
+00:01:35,290 --> 00:01:39,490
+Gemini would otherwise have to guess at,
+and when your AI guesses, it guesses
+
+30
+00:01:39,510 --> 00:01:41,860
+average. Here's a difference side by side.
+
+31
+00:01:41,980 --> 00:01:43,660
+On the left, the vague version.
+
+32
+00:01:43,820 --> 00:01:46,280
+On the right, the specific
+request with all four parts.
+
+33
+00:01:46,640 --> 00:01:49,700
+It's not that much longer, and gives
+Gemini everything it needs to give you
+
+34
+00:01:49,720 --> 00:01:51,480
+something you can actually
+put in front of the client.
+
+35
+00:01:52,300 --> 00:01:54,420
+So the vague is write a
+tagline for my tea brand.
+
+36
+00:01:54,840 --> 00:01:59,780
+The right is task five usable taglines,
+context, constraints, format.
+
+37
+00:02:00,330 --> 00:02:06,930
+Let's open up a demo and show you the
+side-by-side of the differences between vague
+
+38
+00:02:06,950 --> 00:02:12,960
+versus specific. So let's go ahead and
+say write a tagline for my tea brand.
+
+39
+00:02:14,480 --> 00:02:18,400
+There we go. It gives us a lot of options
+and none of them are necessarily what we
+
+40
+00:02:18,420 --> 00:02:24,660
+want. Now, by contrast, let's go ahead and
+create another new chat and then we turn
+
+41
+00:02:24,680 --> 00:02:27,620
+off personal memory and we send it.
+
+42
+00:02:27,640 --> 00:02:29,680
+So now these are a lot better.
+
+43
+00:02:29,700 --> 00:02:34,970
+There's a lot less of them, and this
+doesn't give us information fatigue and
+
+44
+00:02:34,990 --> 00:02:38,040
+decision-making fatigue because
+our options are pretty limited.
+
+45
+00:02:39,170 --> 00:02:42,790
+So if the result still
+misses, don't start over.
+
+46
+00:02:42,970 --> 00:02:43,970
+Fix the part that's missing.
+
+47
+00:02:44,130 --> 00:02:46,390
+If it's too generic, add
+context about the audience.
+
+48
+00:02:46,750 --> 00:02:50,450
+If the tone is off, paste one sentence
+that sounds right and say more like this.
+
+49
+00:02:50,990 --> 00:02:53,930
+Showing beats describing, and if it's
+too long, give it a hard number.
+
+50
+00:02:54,430 --> 00:02:56,730
+Under eight words works
+much better than short.
+
+51
+00:02:57,170 --> 00:03:00,910
+And here's one tip. If you find yourself
+typing the same context over and over
+
+52
+00:03:00,930 --> 00:03:04,430
+again, like the brand description
+and the words to avoid, save it.
+
+53
+00:03:04,570 --> 00:03:09,550
+Keep a small text file of it, and later you
+save it as a Skill, and Gemini remembers
+
+54
+00:03:09,570 --> 00:03:12,670
+it for every chat. These four
+parts aren't just taglines.
+
+55
+00:03:12,690 --> 00:03:14,350
+They work for almost
+everything you'll make.
+
+56
+00:03:14,710 --> 00:03:18,230
+For social captions, the constraint might
+be the platform, the length, and whether
+
+57
+00:03:18,250 --> 00:03:20,590
+you want a question or a
+bold statement as a hook.
+
+58
+00:03:21,070 --> 00:03:23,630
+For image prompts, the context
+is a subject and the mood.
+
+59
+00:03:24,070 --> 00:03:27,490
+The constraint might include composition
+and color and the format is the aspect
+
+60
+00:03:27,510 --> 00:03:31,660
+ratio like a square for a feed or
+vertical for shorts and stories.
+
+61
+00:03:31,860 --> 00:03:36,420
+For emails, the context is who is reading
+and the one thing you want them to do and
+
+62
+00:03:36,440 --> 00:03:38,760
+the constraints are a word limit
+and a clear call to action.
+
+63
+00:03:39,180 --> 00:03:42,560
+The same four parts every time and once
+it's a habit you'll do it without thinking.
+
+64
+00:03:43,110 --> 00:03:47,790
+To recap, every creative prompt needs a
+task, context, constraints, and a format.
+
+65
+00:03:48,190 --> 00:03:52,110
+Ask for several options. Use constraints
+to make the work specific, and when it
+
+66
+00:03:52,130 --> 00:03:55,410
+misses, fix a part that is
+missing instead of starting over.

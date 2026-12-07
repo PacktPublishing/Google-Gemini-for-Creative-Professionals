@@ -1,0 +1,505 @@
+1
+00:00:02,750 --> 00:00:06,230
+If you don't direct the work, you'll
+spend hours fixing generic output.
+
+2
+00:00:06,470 --> 00:00:11,190
+This happens over and over again, and someone
+usually types a quick request, it gets
+
+3
+00:00:11,210 --> 00:00:14,250
+something bland, and he spends
+hours rewriting it line by line.
+
+4
+00:00:14,680 --> 00:00:18,220
+If you're using AI as a typist and not
+as a creative team, then you're using it
+
+5
+00:00:18,240 --> 00:00:20,820
+wrong. In this lecture, I want
+you to take a different role.
+
+6
+00:00:21,980 --> 00:00:26,940
+I want you to be the creative director, and
+your job isn't to write every word, it's
+
+7
+00:00:26,960 --> 00:00:29,860
+to set the direction and the
+standard and give clear feedback.
+
+8
+00:00:31,140 --> 00:00:34,280
+A good creative director
+gives the team five things.
+
+9
+00:00:34,700 --> 00:00:37,350
+One is a brief. What are we making?
+
+10
+00:00:37,550 --> 00:00:39,330
+Why does it matter? The
+second is an audience.
+
+11
+00:00:39,530 --> 00:00:41,290
+Who is it for and what do they feel?
+
+12
+00:00:41,630 --> 00:00:45,150
+The third is the constraints of
+the budget, channel, and rules.
+
+13
+00:00:45,490 --> 00:00:51,130
+Last is the references of what the baseline
+should look like and what the standard
+
+14
+00:00:51,150 --> 00:00:55,150
+of the design is, and then
+decide when it's done.
+
+15
+00:00:55,350 --> 00:00:59,850
+This is the bar that the work needs to
+clear in order for it to go into production
+
+16
+00:00:59,870 --> 00:01:02,130
+and get released.
+
+17
+00:01:04,820 --> 00:01:07,500
+Here's a one-page brief
+template that I like to use.
+
+18
+00:01:07,840 --> 00:01:13,000
+First, it's the job, the one sentence,
+what and why, the audience of who they are
+
+19
+00:01:13,020 --> 00:01:14,360
+and how they feel right now.
+
+20
+00:01:14,520 --> 00:01:16,040
+This is the thing that
+they should remember.
+
+21
+00:01:16,160 --> 00:01:18,480
+If you can't say this in a
+sentence, the brief isn't ready.
+
+22
+00:01:19,060 --> 00:01:24,720
+Then is the rules, the voice, the color,
+the words, we never say, the claims that we
+
+23
+00:01:24,740 --> 00:01:27,880
+can't make, and finally, when are we done?
+
+24
+00:01:28,320 --> 00:01:32,910
+Our example, we're going to use a brief
+attached to this lecture called the Night
+
+25
+00:01:32,930 --> 00:01:35,160
+Garden. The rules look like this.
+
+26
+00:01:35,380 --> 00:01:38,100
+The voice is warm,
+unhurried, never clinical.
+
+27
+00:01:38,640 --> 00:01:41,900
+The colors are deep green, moonlight
+cream, and a touch of lavender.
+
+28
+00:01:42,300 --> 00:01:46,520
+Words we'll never say. It's like something
+like hustle, grind, and anything that is
+
+29
+00:01:46,540 --> 00:01:50,760
+a supplement ad. Claims we can't make is
+anything about sleep, health, or medical
+
+30
+00:01:50,780 --> 00:01:57,360
+benefits. And we'll be done when it's
+on the brief and is distinctive.
+
+31
+00:01:57,980 --> 00:01:59,660
+The client should approve it in one read.
+
+32
+00:02:00,710 --> 00:02:05,570
+So this one page only took 15 minutes to
+write, but it'll save us hours in work.
+
+33
+00:02:06,050 --> 00:02:07,890
+Here's the most important
+move in this lecture.
+
+34
+00:02:08,410 --> 00:02:12,070
+We'll want to tell AI to
+never make it better.
+
+35
+00:02:12,510 --> 00:02:14,850
+Better has no standard, so
+the AI just changes things.
+
+36
+00:02:14,990 --> 00:02:19,070
+Sometimes it'll improve, sometimes it'll
+be worse, and you can't tell which, and
+
+37
+00:02:19,090 --> 00:02:23,390
+that's what sets somebody apart who is a
+novice at AI and somebody who's an expert,
+
+38
+00:02:23,470 --> 00:02:25,470
+you want to be able to set the direction.
+
+39
+00:02:25,570 --> 00:02:27,910
+You don't want to just tell
+it to make things better.
+
+40
+00:02:28,550 --> 00:02:32,010
+Instead, you want to ask it to
+critique the work against your brief.
+
+41
+00:02:32,230 --> 00:02:34,310
+Every note should point
+to a rule or a goal.
+
+42
+00:02:34,970 --> 00:02:38,330
+And this headline, like for example, if
+this headline promises better sleep, which
+
+43
+00:02:38,350 --> 00:02:43,050
+breaks the no health claim rule, we want
+the AI to compare it against the spec that
+
+44
+00:02:43,070 --> 00:02:45,630
+we provide in order for
+it to do a good job.
+
+45
+00:02:46,620 --> 00:02:49,900
+So now let's go ahead and
+test it against the brief.
+
+46
+00:02:49,920 --> 00:02:54,100
+We're going to open Gemini
+in order to test it.
+
+47
+00:02:54,240 --> 00:03:01,210
+We're going to go ahead and upload
+our brief, which I have here.
+
+48
+00:03:01,530 --> 00:03:02,990
+I'm going to go upload the file.
+
+49
+00:03:03,010 --> 00:03:11,450
+It's in my documents. So we're going to
+we're going to paste in a prompt based on
+
+50
+00:03:11,470 --> 00:03:16,090
+this brief, which is, here's the first draft
+for our landing hero landing page hero
+
+51
+00:03:16,110 --> 00:03:18,110
+critique against the attached brief.
+
+52
+00:03:18,130 --> 00:03:25,770
+So this we're going to compare it and
+now we're going to be able to get some
+
+53
+00:03:25,790 --> 00:03:30,700
+distinct feedback, such as forbidden words,
+claims we can't make, off-brand voice.
+
+54
+00:03:30,790 --> 00:03:35,350
+So this brief doesn't have to be very
+polished, it can be very short, but it's we're
+
+55
+00:03:35,370 --> 00:03:39,910
+able to point out everything that we want
+and provide a spec for the AI to actually
+
+56
+00:03:39,930 --> 00:03:43,326
+do its work. That's important.
+
+57
+00:03:43,346 --> 00:03:46,940
+It's spec-based creative design.
+
+58
+00:03:46,960 --> 00:03:50,370
+Let's go back to what we found.
+
+59
+00:03:50,390 --> 00:03:54,240
+It missed the core message, it
+had audience misalignment, etc.
+
+60
+00:03:54,260 --> 00:03:58,140
+So you can see here, these are
+all things that we caught.
+
+61
+00:03:58,160 --> 00:04:00,063
+Let's go ahead and paste
+the follow-up prompt.
+
+62
+00:04:00,083 --> 00:04:03,690
+We're going to fix the and
+keep it under 25 words,
+
+63
+00:04:04,750 --> 00:04:08,690
+give two versions. Close your laptop, Night
+Garden is ten quiet minutes of herbal
+
+64
+00:04:08,710 --> 00:04:10,910
+stillness, which sounds pretty good.
+
+65
+00:04:11,370 --> 00:04:14,190
+And the second one is permission to stop
+for the night, ten unhurried minutes of
+
+66
+00:04:14,210 --> 00:04:15,010
+Night Garden,
+
+67
+00:04:15,990 --> 00:04:18,970
+which also fits the brief that
+we're trying to accomplish.
+
+68
+00:04:19,310 --> 00:04:21,230
+So now let's go back to the lecture.
+
+69
+00:04:21,390 --> 00:04:26,830
+For brand rules, let's talk about that for
+a minute, because vague rules give you
+
+70
+00:04:26,850 --> 00:04:30,270
+vague results. You want to write your
+rules as sentences that you can test.
+
+71
+00:04:30,290 --> 00:04:32,230
+"Be friendly" is really hard to test.
+
+72
+00:04:32,890 --> 00:04:36,750
+Use second person, keep sentences under 20
+words and never use exclamation points,
+
+73
+00:04:36,850 --> 00:04:40,190
+it's easy to test. And the AI
+can check that and so can you.
+
+74
+00:04:40,690 --> 00:04:43,130
+We wanna make things
+very easily verifiable,
+
+75
+00:04:44,490 --> 00:04:49,050
+including a "never say" list, which is
+a very strict block list of what things
+
+76
+00:04:49,070 --> 00:04:50,130
+shouldn't be in the brief.
+
+77
+00:04:51,790 --> 00:04:55,790
+For example, things that should be here
+are like words, "can't claim" lists.
+
+78
+00:04:56,110 --> 00:05:01,190
+Like if you're providing a health product,
+if you don't wanna make unnecessary
+
+79
+00:05:01,210 --> 00:05:02,770
+health claims that aren't true.
+
+80
+00:05:03,310 --> 00:05:07,010
+For a finance brand, you probably
+never wanna guarantee returns.
+
+81
+00:05:07,870 --> 00:05:13,490
+All these small things will save you time
+in generating your creative campaign.
+
+82
+00:05:14,690 --> 00:05:20,930
+And then adding one example of on-brand
+writing will help ground the AI in order to
+
+83
+00:05:20,950 --> 00:05:23,750
+create text that matches
+your desired output.
+
+84
+00:05:24,610 --> 00:05:28,530
+And you wanna keep all these rules in a
+file, upload the same file every time you
+
+85
+00:05:28,550 --> 00:05:33,350
+join a project chat and you'll get consistent
+direction without ever typing a word.
+
+86
+00:05:35,280 --> 00:05:39,140
+When you provide feedback, give feedback
+like a director and not a critic.
+
+87
+00:05:39,620 --> 00:05:42,760
+Make sure you are specific, quote
+the exact words that you mean.
+
+88
+00:05:43,320 --> 00:05:45,660
+For example, the second sentence
+is better than the middle bit.
+
+89
+00:05:46,640 --> 00:05:50,960
+Using the second sentence is very
+directed and it's also very specific.
+
+90
+00:05:51,480 --> 00:05:52,700
+Tie each note to the brief.
+
+91
+00:05:52,980 --> 00:05:57,320
+This helps feedback, this keeps feedback
+about the work and not about the taste, and
+
+92
+00:05:57,340 --> 00:06:00,980
+say what to keep. If you list problems,
+the AI may change the good parts too, so
+
+93
+00:06:00,000 --> 00:06:04,340
+make sure you specify what's
+bad and what to keep.
+
+94
+00:06:04,640 --> 00:06:06,920
+This is very similar to
+how you edit images.
+
+95
+00:06:07,990 --> 00:06:13,050
+Make sure you only give one round of notes
+at a time, then look at the result before
+
+96
+00:06:13,070 --> 00:06:15,770
+the next round. This is the iteration
+loop, which makes you a director.
+
+97
+00:06:16,870 --> 00:06:18,690
+So to recap, you're the director.
+
+98
+00:06:18,950 --> 00:06:20,310
+You set the direction
+and hold the standard.
+
+99
+00:06:20,870 --> 00:06:25,110
+Write a one-page brief with a done-when
+test and ask for a critique against the
+
+100
+00:06:25,130 --> 00:06:27,470
+brief not something that's just better.
+
+101
+00:06:27,990 --> 00:06:31,940
+Choose which notes to apply and then apply
+them, and say what to keep as well as
+
+102
+00:06:31,960 --> 00:06:37,640
+what to change. With these you'll save a
+ton of time editing your creative work and
+
+103
+00:06:37,820 --> 00:06:43,200
+deliver results in the same amount of time
+that would elapse other people in your
+
+104
+00:06:43,220 --> 00:06:44,020
+peers.
+
+105
+00:06:44,420 --> 00:06:49,140
+If there's a single takeaway to take out
+of this lecture, make sure you direct your
+
+106
+00:06:49,160 --> 00:06:50,980
+work, brief critique, and choose.

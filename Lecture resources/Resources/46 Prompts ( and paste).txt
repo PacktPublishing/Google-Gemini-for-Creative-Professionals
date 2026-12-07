@@ -1,0 +1,71 @@
+Gemini in Google Workspace: copy-and-paste prompts
+Prompts marked SCRIPT are word for word from the script. Prompts marked SUGGESTED fill gaps where the script only describes the step.
+Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Files for this demo:
+  Night Garden locked concept summary.txt (paste into the Docs side panel first)
+  Fernway brand template (fictional) (make a copy in Drive, then start the pitch from it)
+  Night Garden pitch deck (fictional) (the finished pitch, for the Vids step)
+  Hero A: the original from your Gemini chat
+
+================================================================================
+1. DOCS: copy deck  [SCRIPT]
+(New Google Doc titled "Night Garden copy deck". Open the Gemini side panel. Paste the locked concept summary, then send:)
+--------------------------------------------------------------------------------
+Create a copy deck for the Night Garden launch from the concept above.
+Include: the concept in one line, the tagline "Close the day gently.", three Instagram captions, two email subject lines, and a landing page hero headline with a subline.
+Voice: warm, unhurried, never clinical. No health or sleep claims. Never say hustle or grind.
+Use clear headings so a reviewer can comment on each item.
+
+(Insert the result. Change one caption by hand. Use suggestion mode for your edit.)
+
+
+================================================================================
+2. SLIDES: the pitch  [SCRIPT]
+(Open your copy of the Fernway brand template. Open the Gemini side panel and send:)
+--------------------------------------------------------------------------------
+Create a title slide for the Night Garden launch: The Ten-Minute Garden. Tagline: Close the day gently.
+
+Then add the audience insight slide  [SUGGESTED wording, using the headline from the copy deck]
+--------------------------------------------------------------------------------
+Add one slide for the audience insight. Headline: "Evenings are where our audience feels most rushed." One supporting line underneath. No bullets. Keep my template, fonts, and colors.
+
+If Gemini gives you a slide with lots of bullets  [SUGGESTED, from the script's advice]
+--------------------------------------------------------------------------------
+Cut this slide to one headline and one supporting line.
+
+(Insert Hero A on the concept slide: Insert > Image > Upload from computer.)
+
+
+================================================================================
+3. GMAIL: the send  [SCRIPT]
+(New message to a dummy address such as client@example.com. Use Gemini's writing help with:)
+--------------------------------------------------------------------------------
+Write a short email to the client sharing the Night Garden copy deck and pitch deck.
+Ask for feedback on the three captions and the hero headline by Friday.
+Friendly, confident, under 120 words.
+
+Then refine  [SCRIPT direction]
+--------------------------------------------------------------------------------
+Make it shorter.
+
+(Read it out loud, fix one line so it sounds like you. Do NOT send.)
+
+
+================================================================================
+4. VIDS: one-minute walkthrough  [SUGGESTED prompt; the script describes the step]
+(Open Google Vids and start a new video with Gemini. Or open the Night Garden pitch deck in Slides and use File > Convert to video, if your account offers it.)
+--------------------------------------------------------------------------------
+Create a one-minute walkthrough video of the Night Garden launch pitch for teammates who missed the meeting.
+Cover: the audience insight, the concept "The Ten-Minute Garden", the tagline "Close the day gently.", three example executions, the channel plan, and next steps.
+Calm, warm tone. Deep green, moonlight cream, and a touch of lavender. No health or sleep claims.
+
+Optional voiceover script for the walkthrough  [SUGGESTED, about 45 seconds read aloud]
+--------------------------------------------------------------------------------
+Quick walkthrough of the Night Garden launch, for anyone who missed the meeting.
+Our audience is still half at work at nine p.m. They want permission to stop.
+So the concept is The Ten-Minute Garden. Ten quiet minutes that tell your day it's over.
+The tagline is "Close the day gently."
+You'll see it on Instagram, in the launch email, and on the landing page, all built from the same hero image.
+The copy deck and the pitch deck are in the project folder.
+Please add your comments on the three captions and the hero headline by Friday.

@@ -1,0 +1,235 @@
+1
+00:00:02,750 --> 00:00:06,510
+Have you ever asked an AI to write in a
+professional tone and gotten something that
+
+2
+00:00:06,530 --> 00:00:10,510
+sounds like a bank? That's because professional
+means a hundred different things and
+
+3
+00:00:10,530 --> 00:00:12,270
+in this lecture, I'll
+show you a better way.
+
+4
+00:00:12,670 --> 00:00:15,110
+Instead of describing the style
+you want, you want to show it.
+
+5
+00:00:15,390 --> 00:00:17,470
+This is one of my favorite
+techniques because it's simple.
+
+6
+00:00:17,850 --> 00:00:22,490
+It works in every AI tool I've used
+and it's exactly how you'd brief
+
+7
+00:00:23,570 --> 00:00:27,910
+a human. If you hired a freelance writer,
+you wouldn't just say be professional, you
+
+8
+00:00:27,930 --> 00:00:30,930
+send them a few pieces you
+love and say like this.
+
+9
+00:00:31,550 --> 00:00:33,370
+There are two terms you'll hear.
+
+10
+00:00:33,690 --> 00:00:37,030
+Zero-shot means you describe
+the task and give no examples.
+
+11
+00:00:37,470 --> 00:00:39,450
+It's fast and for simple jobs it's fine.
+
+12
+00:00:39,870 --> 00:00:42,910
+Few-shot means you include a few
+examples of what good looks like.
+
+13
+00:00:43,310 --> 00:00:47,490
+Gemini picks up on the rhythm and the
+sentence length and the word choices and the
+
+14
+00:00:47,510 --> 00:00:50,550
+attitude, much more reliably
+than from a description.
+
+15
+00:00:51,030 --> 00:00:53,570
+There's also one-shot
+which is a single example.
+
+16
+00:00:53,950 --> 00:00:56,710
+It helps but one example
+can be copied too closely.
+
+17
+00:00:57,310 --> 00:01:00,650
+Two or three examples give Gemini a pattern
+to follow rather than a single sentence
+
+18
+00:01:00,670 --> 00:01:03,690
+to imitate. That's the sweet
+spot for most creative work.
+
+19
+00:01:04,130 --> 00:01:05,950
+The examples should be good, by the way.
+
+20
+00:01:06,010 --> 00:01:11,510
+If you feed it mediocre examples, you will
+get mediocre work that perfectly matches
+
+21
+00:01:11,530 --> 00:01:16,697
+them. So let's open up a demo and we're
+gonna go ahead and open this up in Gemini.
+
+22
+00:01:16,917 --> 00:01:21,937
+In the first run, write five Instagram
+captions for Night Garden in a calm, peaceful
+
+23
+00:01:21,957 --> 00:01:27,137
+tone. Here we also want to
+include the brand guideline
+
+24
+00:01:28,377 --> 00:01:31,537
+which we have here. This
+is fine but generic.
+
+25
+00:01:31,957 --> 00:01:36,437
+All of these seem pretty normal
+and nothing really stands out.
+
+26
+00:01:37,157 --> 00:01:42,237
+Next, let's go ahead and write some in
+the brand voice, and we're gonna provide
+
+27
+00:01:42,257 --> 00:01:45,297
+examples like, the kettle knows
+the day is done before you do.
+
+28
+00:01:45,317 --> 00:01:47,597
+Lavender, lemon balm, and
+the sound of nothing much.
+
+29
+00:01:48,157 --> 00:01:54,757
+So these will provide Gemini with an example,
+and notice how much better they are.
+
+30
+00:01:55,097 --> 00:01:57,957
+They're short sentences, small
+sensory details, and a little wit.
+
+31
+00:01:58,117 --> 00:02:02,157
+They picked up on the pattern from those
+examples and was able to generate more that
+
+32
+00:02:02,177 --> 00:02:03,717
+was similar to what we have.
+
+33
+00:02:03,983 --> 00:02:05,717
+So, where do you find good examples?
+
+34
+00:02:05,937 --> 00:02:09,637
+The best source is through your client's
+own best performing work, their top posts,
+
+35
+00:02:09,777 --> 00:02:14,257
+their favorite emails. Next, look at the
+brand guide for the lines that really sound
+
+36
+00:02:14,277 --> 00:02:18,197
+like them. If you're starting a brand from
+scratch, like our tea brand, write three
+
+37
+00:02:18,217 --> 00:02:22,837
+lines yourself. Spend 10 minutes on them
+and they'll steer hundreds of outputs so
+
+38
+00:02:22,857 --> 00:02:25,657
+they're worth the effort. Once
+you have them, save them.
+
+39
+00:02:25,997 --> 00:02:29,737
+Keep your best three or four lines in a
+document called something like voice samples
+
+40
+00:02:29,857 --> 00:02:32,257
+and update it whenever a
+new line performs well.
+
+41
+00:02:32,697 --> 00:02:36,397
+Later, you can save those samples in a
+Skill, Gemini's saved instructions so you
+
+42
+00:02:36,417 --> 00:02:37,757
+don't have to paste them in every time.
+
+43
+00:02:38,117 --> 00:02:42,037
+For now, a simple document is enough and
+when a client approves a new line they love
+
+44
+00:02:42,057 --> 00:02:45,817
+add it to the list. Your examples should
+get better as the project goes on.
+
+45
+00:02:45,950 --> 00:02:48,110
+To recap, describing a tone is a guess.
+
+46
+00:02:48,570 --> 00:02:52,690
+Showing examples gives Gemini a target and
+two to three samples are usually enough
+
+47
+00:02:52,710 --> 00:02:54,590
+and the same trick works for images.
+
+48
+00:02:54,950 --> 00:02:58,990
+Keep a small file of lines and images you
+love for each brand and you'll reuse it
+
+49
+00:02:59,010 --> 00:02:59,810
+constantly.

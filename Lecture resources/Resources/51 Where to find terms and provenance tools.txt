@@ -1,0 +1,19 @@
+Where to find terms and provenance tools (checked Nov 25, 2026)
+Not legal advice. Terms change and differ by country, plan, and tool. Open each link on recording day to make sure it still works, and read the current version yourself.
+
+GOOGLE / GEMINI
+Google Terms of Service:                 https://policies.google.com/terms
+Generative AI Prohibited Use Policy:     https://policies.google.com/terms/generative-ai/use-policy
+Gemini Apps Privacy Hub:                 https://support.google.com/gemini/answer/13594961
+In the app: Settings & help (bottom left on desktop) links to the terms and privacy pages.
+SynthID check: in a Gemini chat, upload an image (or a short video) and ask whether it was made or edited with Google AI. It checks only for Google's SynthID watermark. "Not detected" doesn't prove a human made it.
+Use the ORIGINAL file downloaded from Gemini. Screenshots or frames pulled from a video may not keep the watermark.
+
+OPENAI / CHATGPT
+OpenAI Terms and policies:               https://openai.com/policies/
+Provenance signals (C2PA) help article:  https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools
+In the app: Settings links to the terms and usage policies.
+Content Credentials (C2PA) metadata can be stripped by screenshots, edits, conversions, and uploads, so a missing credential doesn't prove anything.
+
+YOUR OWN RECORD (the one you control)
+For every asset, note: tool, model (if shown), date, the prompt or where it lives, and the file name. Keep it in the handoff doc.

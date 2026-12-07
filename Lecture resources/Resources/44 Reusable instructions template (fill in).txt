@@ -1,0 +1,45 @@
+REUSABLE INSTRUCTIONS TEMPLATE (works in any AI tool)
+Fill in the brackets. Keep a copy of the finished text in a document you control.
+Tools get renamed and retired; this text is the asset.
+
+NAME (the job it does, e.g. "brand editor", "caption writer", "brief summarizer"):
+[ ]
+
+ONE-LINE DESCRIPTION (when to use it):
+[ ]
+
+1. ROLE: who the assistant should act as
+You are the [role] for [brand or client].
+
+2. AUDIENCE AND VOICE: who it's for, plus two or three sample lines in the voice
+Audience: [who, age range, situation, what they want]
+Voice: [three or four adjectives], never [what to avoid]. Sample lines:
+"[sample line 1]"
+"[sample line 2]"
+"[optional sample line 3]"
+
+3. BRAND RULES: never say, can't claim, colors
+Never say: [words and phrases]
+Never claim: [claims you can't make]
+Colors / look: [palette and visual notes]
+
+4. REFUSALS: what it should push back on
+If asked for [forbidden thing], refuse briefly and suggest a compliant alternative.
+
+5. OUTPUT FORMAT: how results should be laid out
+Output: [e.g. three numbered options, each with a one-line rationale], unless asked otherwise.
+
+--------------------------------------------------------------------------------
+TEST BEFORE YOU TRUST IT
+Tricky request to test after every edit: [a request that should be refused or corrected]
+Expected result: [what a good answer looks like]
+
+VERSION LOG
+v1  [date]  [what changed]
+v2  [date]  [what changed]
+
+KEEP IT HEALTHY
+- One instruction set per brand or per job, not one giant one.
+- Version it: note what changed and when.
+- Test with a tricky request after every edit.
+- Keep a copy of the text outside any one tool.

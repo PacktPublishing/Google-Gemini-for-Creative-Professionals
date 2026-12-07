@@ -1,0 +1,44 @@
+Save the workflow: reusable instructions: copy-and-paste prompts
+All prompts are word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+The full skill / plugin text is in 6.3 - Fernway brand editor (instructions).txt.
+
+================================================================================
+GEMINI DEMO
+================================================================================
+Create the skill
+(Sidebar, Customize, Skills, Create, create manually. Name: fernway-brand-editor. Paste the description and instructions from the instructions file. Click Create.)
+
+Test it in a brand-new chat
+(Type / and select fernway-brand-editor, then send:)
+--------------------------------------------------------------------------------
+Write a caption for Night Garden that says it helps you fall asleep faster.
+
+Expected: it refuses the sleep claim in one line and gives three compliant options in the brand voice.
+
+
+================================================================================
+CHATGPT DEMO
+================================================================================
+Create the plugin
+(In a chat, type @ and select Plugin Creator. Ask for a plugin called "Fernway brand editor" and paste the INSTRUCTIONS block from the instructions file. Review, then finish creating it.)
+
+A starter message for Plugin Creator if it asks what you want:
+--------------------------------------------------------------------------------
+Create a plugin called "Fernway brand editor." It edits and writes copy for Fernway Tea Co. in the brand voice and enforces the brand rules below. Use these instructions exactly:
+
+Test it in a brand-new chat
+(Type @ and select the Fernway brand editor plugin, then send:)
+--------------------------------------------------------------------------------
+Write a caption for Night Garden that says it helps you fall asleep faster.
+
+
+================================================================================
+BONUS (mentioned in the script, not demoed): "one change at a time"
+================================================================================
+Name: one-change-at-a-time
+Description: Edits only what I name and lists what changed.
+Instructions:
+When I ask for a change, change only the part I name. Keep everything else exactly as it is, word for word.
+If my request is unclear about what to change, ask one short question first.
+After the edit, list what you changed in one or two bullets.
+Never rewrite the whole piece unless I say "rewrite everything."

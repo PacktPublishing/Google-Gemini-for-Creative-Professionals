@@ -1,0 +1,422 @@
+WEBVTT
+
+00:00:02.750 --> 00:00:06.850
+For years, AI images had one
+embarrassing weakness, text.
+
+00:00:07.190 --> 00:00:11.710
+You asked for a poster that said, grand
+opening, and you would get garbled text in
+
+00:00:11.750 --> 00:00:15.950
+a beautiful font. Things have improved a
+lot, and today's best image models can set
+
+00:00:15.990 --> 00:00:17.810
+short text surprisingly well.
+
+00:00:17.850 --> 00:00:21.790
+But surprisingly well isn't the same as
+ready to ship, and a single wrong letter on
+
+00:00:21.830 --> 00:00:24.090
+a client graphic is a very public mistake.
+
+00:00:24.390 --> 00:00:27.850
+In this lecture, I'll show you a method
+that gets you a readable, shippable text in
+
+00:00:27.890 --> 00:00:31.890
+AI images, quote cards, simple
+diagrams, and one-stat graphics.
+
+00:00:31.930 --> 00:00:35.130
+and the method works no
+matter which tool you use.
+
+00:00:36.450 --> 00:00:37.890
+Let's start with the text breaks.
+
+00:00:38.330 --> 00:00:42.130
+In one minute and no math. An image
+model doesn't type letters the way a word
+
+00:00:42.170 --> 00:00:46.170
+processor does. It draws them as shapes
+along with everything else in the picture.
+
+00:00:46.530 --> 00:00:50.610
+Newer models are much better at
+this, but the risk is still there.
+
+00:00:50.810 --> 00:00:53.370
+Long passages and small type fail fast.
+
+00:00:53.570 --> 00:00:57.810
+Unusual words and names are risky, and
+every extra word is another chance for a
+
+00:00:57.850 --> 00:01:02.290
+mistake. The deeper why it comes down to
+how different kinds of image models work,
+
+00:01:02.570 --> 00:01:07.010
+and you don't need to get it this
+right, the practical takeaway is simple.
+
+00:01:07.670 --> 00:01:10.650
+Fewer words, bigger
+type, and always check.
+
+00:01:11.050 --> 00:01:13.470
+There's one more reason
+to keep text short.
+
+00:01:13.570 --> 00:01:17.370
+Even when the model gets every letter
+right, long text on an image is hard to read
+
+00:01:17.410 --> 00:01:19.710
+on a phone. Your audience is scrolling.
+
+00:01:19.950 --> 00:01:22.670
+They give a graphic about
+a second of thought.
+
+00:01:22.850 --> 00:01:26.470
+So it's short text is just safer for
+the model and it's better design.
+
+00:01:26.990 --> 00:01:30.630
+Here's a method that you can
+reuse over and over again.
+
+00:01:30.790 --> 00:01:34.450
+Words first. Write and approve the
+exact text before you make the image.
+
+00:01:34.490 --> 00:01:38.290
+Do it in a chat or a document
+where text is cheap to change.
+
+00:01:38.410 --> 00:01:40.530
+Never let the image model write your copy.
+
+00:01:41.850 --> 00:01:44.630
+Keep it to a few words
+with a clear hierarchy.
+
+00:01:44.930 --> 00:01:48.810
+One big line, maybe one small line, and
+choose the aspect ratio for where it will
+
+00:01:48.850 --> 00:01:53.710
+be posted. Generate. Put the exact text
+in quotation marks in your prompt and say
+
+00:01:53.750 --> 00:01:56.370
+where it goes and how big. Inspect.
+
+00:01:57.150 --> 00:01:59.810
+Check every single character at full size.
+
+00:02:00.090 --> 00:02:01.690
+Read it backwards if you have to.
+
+00:02:01.750 --> 00:02:04.890
+Your brain autocorrects
+you when you read normally.
+
+00:02:05.130 --> 00:02:09.550
+And fix. If one word is
+wrong, edit just that part.
+
+00:02:09.670 --> 00:02:14.210
+And if the text is long or very small or
+the client needs exact brand fonts, finish
+
+00:02:14.250 --> 00:02:17.510
+in a design tool. That's not failure,
+that's professional judgment.
+
+00:02:17.930 --> 00:02:21.330
+I want to stress the final step
+because it's the one that people skip.
+
+00:02:21.470 --> 00:02:26.370
+If you ask the image model how to make a
+motivational quote card for tea, I will
+
+00:02:26.410 --> 00:02:28.790
+write a quote and design
+it at the same time.
+
+00:02:28.830 --> 00:02:33.250
+You'll get a mediocre quote, or you'll
+be checking spelling on words you never
+
+00:02:33.290 --> 00:02:36.850
+approved. Separate the
+jobs and create a pipeline.
+
+00:02:37.630 --> 00:02:40.590
+Writing happens in text.
+Design happens in the image.
+
+00:02:41.870 --> 00:02:44.290
+Let's be clear about what
+works and what doesn't.
+
+00:02:44.470 --> 00:02:48.790
+What's reliable is a short quote, a headline,
+or one big number, two or three text
+
+00:02:48.830 --> 00:02:52.890
+elements on the graphics, and large text
+with good contrast against the background.
+
+00:02:52.930 --> 00:02:55.910
+What's risky is paragraphs or fine print.
+
+00:02:56.350 --> 00:03:01.030
+Tables with lots of small labels are
+also risky and exact brand fonts as well.
+
+00:03:01.270 --> 00:03:04.590
+Anything legal like disclaimers or pricing
+terms, those should always be set as a
+
+00:03:04.630 --> 00:03:08.250
+real text in a design tool. Because a
+typo and a disclaimer is not a creative
+
+00:03:08.290 --> 00:03:09.870
+problem, it's a legal one.
+
+00:03:10.650 --> 00:03:13.350
+Let's make three graphics
+on example tbrand.
+
+00:03:14.350 --> 00:03:18.510
+We'll make a quote card, a simple
+diagram, and a one-stat graphic.
+
+00:03:18.690 --> 00:03:21.970
+And the words are already proofed, so
+the image model's only job is design.
+
+00:03:22.010 --> 00:03:26.890
+I'm going to go ahead and open Gemini
+so I'm going to go ahead and ask it to
+
+00:03:26.930 --> 00:03:32.590
+create an exact 4:5 quote card for
+Instagram with exactly some text
+
+00:03:32.630 --> 00:03:37.810
+and Quotations with the style deep green
+background moonlight cream lettering and few
+
+00:03:37.850 --> 00:03:39.670
+hand-drawn lavender sprigs
+
+00:03:43.370 --> 00:03:48.390
+While this generates look at how this
+prompt is built we talked about the
+
+00:03:48.430 --> 00:03:53.110
+quotations and and we
+specify the aspect ratio.
+
+00:03:53.150 --> 00:03:58.790
+The more specification, the better, and
+the more closely we'll get a response that
+
+00:03:58.830 --> 00:03:59.950
+we're okay with.
+
+00:04:01.330 --> 00:04:05.210
+So you can see here, this generates
+something that looks pretty good.
+
+00:04:08.570 --> 00:04:14.330
+In addition, the text reads
+very well, and we got exactly
+
+00:04:14.370 --> 00:04:16.710
+what we needed from this prompt.
+
+00:04:16.750 --> 00:04:22.550
+Now, let's go ahead and try another
+prompt, and we're going to change
+
+00:04:22.590 --> 00:04:23.790
+a small detail.
+
+00:04:25.990 --> 00:04:30.470
+We changed it to a 1:1 aspect
+ratio, and we changed the text.
+
+00:04:30.750 --> 00:04:35.470
+In addition, we changed some of the styling,
+however, it's a very simple graphic to
+
+00:04:35.510 --> 00:04:36.510
+the previous one.
+
+00:04:37.830 --> 00:04:42.570
+And diagrams are a great use of
+the image generation capability.
+
+00:04:43.230 --> 00:04:48.770
+we wanted to create a three-step ritual
+and we accomplished that relatively quickly
+
+00:04:48.810 --> 00:04:53.690
+with ease. Notice how all
+the text looks correct and
+
+00:04:53.730 --> 00:04:57.690
+we spell check each one as best practice.
+
+00:04:57.950 --> 00:05:01.030
+Now we're going to create
+something more complicated.
+
+00:05:01.410 --> 00:05:05.930
+We're going to create a
+9:16 vertical story graphic.
+
+00:05:05.990 --> 00:05:11.270
+We have one large number 10
+and under it we have some text.
+
+00:05:11.430 --> 00:05:13.410
+We change the style slightly.
+
+00:05:15.790 --> 00:05:20.470
+Now best practice, we proofread it.
+
+00:05:20.610 --> 00:05:26.270
+The animation or the design looks all
+right and all the text looks correct.
+
+00:05:26.310 --> 00:05:31.490
+Now before we go back let's do one more
+more complicated infographic demo just to
+
+00:05:31.530 --> 00:05:37.590
+show the capabilities of Gemini
+and other image generation models.
+
+00:05:37.990 --> 00:05:43.750
+So we're going to take a more
+complicated infographic style
+
+00:05:43.790 --> 00:05:49.410
+where we lay out various different
+slides and do it in a four by
+
+00:05:49.450 --> 00:05:51.970
+five style with a lot of text.
+
+00:05:54.010 --> 00:05:57.370
+So notice how this prompt
+has become more complicated.
+
+00:05:57.410 --> 00:06:02.550
+We define exact colors, we define exact
+text, and we define the exact scene.
+
+00:06:02.730 --> 00:06:08.650
+However, it looks like generated it
+extremely well and it showed us the test
+
+00:06:08.690 --> 00:06:14.370
+laid out very formatted well and we're
+going to read through every one for best
+
+00:06:14.410 --> 00:06:16.370
+practice to make sure there's no typos.
+
+00:06:17.450 --> 00:06:22.990
+This looks correct and because
+it passed our validation
+
+00:06:23.030 --> 00:06:25.810
+this is good to go and ready to ship.
+
+00:06:26.270 --> 00:06:27.750
+Now let's go back to our slides.
+
+00:06:28.070 --> 00:06:29.710
+Here's the inspection checklist.
+
+00:06:29.910 --> 00:06:31.750
+It's on the prompt sheet in resource.
+
+00:06:32.090 --> 00:06:35.210
+First read every word at
+full size one at a time.
+
+00:06:35.290 --> 00:06:39.810
+Check spelling, spacing, and punctuation
+including apostrophes and quotation marks.
+
+00:06:39.870 --> 00:06:43.110
+This is stuff that models love to change
+and compare it against your approved
+
+00:06:43.150 --> 00:06:47.470
+text character by character and whenever
+possible ask a second person to read it.
+
+00:06:47.550 --> 00:06:49.850
+Fresh eyes catch what yours skip.
+
+00:06:51.750 --> 00:06:54.510
+And here's when I finish
+in a design tool instead.
+
+00:06:54.570 --> 00:06:59.590
+When there's long text, legal text,
+or prices, exact brand font or strict
+
+00:06:59.630 --> 00:07:03.290
+templates, and campaigns with
+a lot of sizes and versions.
+
+00:07:03.470 --> 00:07:07.270
+In these cases, I'll generate the image
+without text, leave clear space, and set
+
+00:07:07.310 --> 00:07:11.570
+the type myself. It's faster than fighting
+the model and exactly right every time.
+
+00:07:12.290 --> 00:07:17.350
+To recap what we learned, remember to
+use fewer words, bigger type, clear
+
+00:07:17.390 --> 00:07:21.790
+hierarchy. Write in approve the words
+before you make the image, quote the exact
+
+00:07:21.830 --> 00:07:27.610
+text in your prompt, and inspect every
+character at full size, and fix just
+
+00:07:27.650 --> 00:07:31.590
+the failing part or finish the
+design in a tool when the job calls.
+
+00:07:31.690 --> 00:07:36.310
+Here's a key takeaway and one thing to
+always remember, approve the words first and
+
+00:07:36.350 --> 00:07:40.490
+then inspect every letter. For your words,
+bigger type and design tool when the job
+
+00:07:40.530 --> 00:07:41.530
+is needed.

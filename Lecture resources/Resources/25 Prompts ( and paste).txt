@@ -1,0 +1,34 @@
+Summarizing source material for a creative brief: copy-and-paste prompts
+Word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Start a new chat and rename it "Client intake". Upload BOTH files from this folder first:
+  3.6 - Client call transcript (made up).pdf
+  3.6 - Research note (made up).pdf
+Then send these four prompts in order, in the same chat.
+
+================================================================================
+1. Extract
+--------------------------------------------------------------------------------
+From these two files, extract: the client's goals, the audience, constraints, deadlines, and three direct quotes from the client that capture what they want.
+Quote exactly and say which file each item came from.
+
+================================================================================
+2. Fill the brief
+--------------------------------------------------------------------------------
+Now fill in my one-page brief using only what's in the files: the job, the audience, the message, rules, and done when.
+Write "unknown" for anything the files don't say.
+
+================================================================================
+3. Flag gaps
+--------------------------------------------------------------------------------
+What's missing, unclear, or contradictory in these files? Give me a list of questions to ask the client before we start.
+
+================================================================================
+4. Questions to the client
+--------------------------------------------------------------------------------
+Turn the most important three questions into a short, friendly email to the client. Under 100 words. Plain language, no jargon.
+
+================================================================================
+Backup, only if it misses the planted contradiction (premium vs affordable everyday tea):
+--------------------------------------------------------------------------------
+Do the two files agree on price positioning?

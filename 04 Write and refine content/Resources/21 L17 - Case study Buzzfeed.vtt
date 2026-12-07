@@ -1,0 +1,201 @@
+WEBVTT
+
+00:00:00.010 --> 00:00:05.320
+Now, let's look at a case study of how
+BuzzFeed uses ChatGPT in order to enhance
+
+00:00:05.340 --> 00:00:07.620
+their website by creating
+content on the fly.
+
+00:00:08.120 --> 00:00:13.760
+And this is a collaboration between
+BuzzFeed and ChatGPT, and they have a quiz
+
+00:00:13.780 --> 00:00:18.200
+format that gets turned into
+unique responses based on you.
+
+00:00:18.580 --> 00:00:21.005
+It uses the chatbot to take the prompt
+
+00:00:21.025 --> 00:00:23.920
+that's generated via
+the quiz and then return
+
+00:00:23.940 --> 00:00:28.860
+a unique answer for you. So let's go ahead
+and click through one just to see what it
+
+00:00:28.880 --> 00:00:31.620
+looks like. So I'm clicking on the quiz.
+
+00:00:31.680 --> 00:00:35.540
+If your kids are off from school right
+now, here's an AI quiz to generate fun
+
+00:00:35.560 --> 00:00:40.120
+activities for them. And it's created by
+Buzzy the Robot, which is the chatbot.
+
+00:00:40.140 --> 00:00:44.440
+And then it's curated by
+a BuzzFeed staff member.
+
+00:00:44.540 --> 00:00:46.380
+So let's go ahead and get started.
+
+00:00:46.460 --> 00:00:48.260
+Enter as many ages as relevant.
+
+00:00:48.280 --> 00:00:50.480
+How old are your kids?
+Let's say they are 14.
+
+00:00:50.860 --> 00:00:52.240
+How many kids are you planning for?
+
+00:00:52.360 --> 00:00:55.680
+Five. Let's say they like being at home.
+
+00:00:55.720 --> 00:00:58.640
+Where are you based?
+I'm going to say New York.
+
+00:00:59.160 --> 00:01:02.560
+And then what is the amount you're
+willing to spend on activity?
+
+00:01:02.660 --> 00:01:06.060
+200. How long do you want
+these activities to last?
+
+00:01:06.120 --> 00:01:08.920
+30 minutes to an hour
+and one to three hours.
+
+00:01:08.940 --> 00:01:10.620
+Is there anything your
+children hate doing?
+
+00:01:10.640 --> 00:01:15.740
+They hate long walks. And then how do
+you want the activity to be for you?
+
+00:01:15.760 --> 00:01:16.880
+Do you want it to be relaxing?
+
+00:01:16.920 --> 00:01:18.000
+Let's make it relaxing.
+
+00:01:18.740 --> 00:01:20.460
+Are you willing to drive? Yes.
+
+00:01:20.980 --> 00:01:24.880
+And how many suggestions are you
+looking for Buzzy to provide you?
+
+00:01:24.900 --> 00:01:27.060
+Let's say three to five,
+and then you click I'm done.
+
+00:01:27.080 --> 00:01:29.720
+And now Buzzy is providing the answers.
+
+00:01:30.080 --> 00:01:32.360
+So how does BuzzFeed do this?
+
+00:01:33.100 --> 00:01:37.620
+They are taking the responses from the
+quiz and creating a prompt out of it.
+
+00:01:37.640 --> 00:01:42.080
+And then when the prompt is built, based
+on your responses, they send it to the
+
+00:01:42.100 --> 00:01:46.220
+ChatGPT API in order to get a few ideas.
+
+00:01:46.300 --> 00:01:48.580
+So here are some ideas that are generated.
+
+00:01:49.020 --> 00:01:52.900
+The movie night at home with popcorn
+and cozy blankets, indoor spa session.
+
+00:01:52.920 --> 00:01:57.440
+These are some good ideas. There's a DIY
+crafts, which is definitely in my budget,
+
+00:01:57.900 --> 00:02:00.760
+board game tournament,
+et cetera, et cetera.
+
+00:02:00.860 --> 00:02:06.060
+So we can retake this and start
+over and change our responses.
+
+00:02:06.460 --> 00:02:11.900
+But behind the scenes, how
+this works is they take each
+
+00:02:11.920 --> 00:02:14.920
+question and then put it into a prompt.
+
+00:02:15.080 --> 00:02:16.880
+The prompts might look
+something like this.
+
+00:02:17.000 --> 00:02:19.840
+Let's start with the basics.
+How old are your kids?
+
+00:02:19.960 --> 00:02:25.640
+When you say 14, it creates a prompt
+that says, my kids are 14 and I'm looking
+
+00:02:25.660 --> 00:02:28.680
+for things to do with them
+since they're off school.
+
+00:02:28.900 --> 00:02:30.424
+And then for the question, how many
+
+00:02:30.444 --> 00:02:32.340
+children are you planning
+the activity for?
+
+00:02:32.620 --> 00:02:36.040
+You say an answer and then
+it's converted into a prompt.
+
+00:02:36.280 --> 00:02:39.820
+I'm looking to plan for my five children.
+
+00:02:40.440 --> 00:02:43.540
+Do you want the activity
+to be at home or indoors?
+
+00:02:43.560 --> 00:02:47.120
+When you say at home, you say,
+I want the activity to be at home.
+
+00:02:47.140 --> 00:02:52.720
+And then once you create this prompt, then
+it just takes it and then sends it to the
+
+00:02:52.740 --> 00:02:55.181
+ChatGPT API in its raw form, and then
+
+00:02:55.201 --> 00:02:58.260
+responds with all the
+options that the chatbot
+
+00:02:58.280 --> 00:03:03.980
+presents. So that's how
+BuzzFeed uses the ChatGPT
+
+00:03:04.000 --> 00:03:08.940
+API to generate content on
+the fly on their website.
+

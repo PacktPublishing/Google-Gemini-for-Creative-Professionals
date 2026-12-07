@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00.000 --> 00:01.680
+Instructor: It has been some time
+
+00:01.680 --> 00:05.100
+since I have updated this course.
+
+00:05.100 --> 00:09.600
+However, recent events in AI has led
+
+00:09.600 --> 00:12.720
+to a new innovation that I think should be covered
+
+00:12.720 --> 00:13.830
+and included in this course,
+
+00:13.830 --> 00:17.460
+which is the recent GPT 4o image generation update,
+
+00:17.460 --> 00:20.730
+which introduces auto regressive models compared
+
+00:20.730 --> 00:22.800
+to the typical diffusion models
+
+00:22.800 --> 00:24.360
+that have existed in the marketplace
+
+00:24.360 --> 00:28.800
+up to the last beginning of this year, 2025.
+
+00:28.800 --> 00:31.260
+So let's go ahead and get into it
+
+00:31.260 --> 00:34.388
+and learn more about this auto regressive technique.
+
+00:34.388 --> 00:36.900
+So what are auto regressive models?
+
+00:36.900 --> 00:40.080
+This is more similar to the current way
+
+00:40.080 --> 00:45.008
+that chatbots generate texts like paragraphs and stories.
+
+00:45.008 --> 00:48.720
+It's different than other image generation models so far
+
+00:48.720 --> 00:52.770
+because it is building upon previous tokens
+
+00:52.770 --> 00:54.330
+that have already been generated.
+
+00:54.330 --> 00:55.880
+This makes it much more similar
+
+00:57.690 --> 01:00.300
+to the paragraph generation text generation.
+
+01:00.300 --> 01:03.870
+And the pros are that it creates consistent images
+
+01:03.870 --> 01:07.050
+over a sequence and it maintains a context.
+
+01:07.050 --> 01:11.550
+However, it is much slower and much more expensive.
+
+01:11.550 --> 01:13.530
+Another interesting thing
+
+01:13.530 --> 01:16.980
+that happens is text is generated correctly,
+
+01:16.980 --> 01:21.360
+which has been a main problem with diffusion based models
+
+01:21.360 --> 01:22.710
+because diffusion based models
+
+01:22.710 --> 01:24.630
+generate everything all at once.
+
+01:24.630 --> 01:27.240
+It creates random noise and it tries to turn that noise
+
+01:27.240 --> 01:28.770
+into something that's seen before.
+
+01:28.770 --> 01:32.040
+And a lot of times text gets messed up in that process
+
+01:32.040 --> 01:35.610
+just because when everything gets onboard at the same time,
+
+01:35.610 --> 01:38.310
+there might be conflicts at different parts of the image
+
+01:38.310 --> 01:42.840
+and then a incorrect text gets outputted.
+
+01:42.840 --> 01:46.380
+However, auto regressive models go generate the image left
+
+01:46.380 --> 01:51.000
+to right top down, similar to regular writing and painting
+
+01:51.000 --> 01:55.290
+and drawing, which ends up having more consistent text
+
+01:55.290 --> 01:57.540
+and also lets you use a context
+
+01:57.540 --> 02:01.530
+which lets you maintain consistent images over time.
+
+02:01.530 --> 02:03.450
+So how to think about it,
+
+02:03.450 --> 02:05.730
+auto regressive image generation is a lot more similar
+
+02:05.730 --> 02:08.880
+to painting while diffusion is like throwing random darts
+
+02:08.880 --> 02:12.030
+at a board and it tries to make it similar
+
+02:12.030 --> 02:13.590
+to something you've seen before.
+
+02:13.590 --> 02:15.180
+So diffusion is like all at once.
+
+02:15.180 --> 02:17.190
+Auto regressive is more procedural
+
+02:17.190 --> 02:19.650
+and auto regressive in that case ends up being
+
+02:19.650 --> 02:20.760
+a little bit more creative
+
+02:20.760 --> 02:24.183
+because it can create things that it's never seen before.
+
+02:25.020 --> 02:27.360
+It has seen maybe seen similar styles
+
+02:27.360 --> 02:31.740
+and can create something based on that style that's similar.
+
+02:31.740 --> 02:35.670
+However, diffusion is kind of like
+
+02:35.670 --> 02:38.010
+reproducing its training data,
+
+02:38.010 --> 02:39.660
+so it's much harder
+
+02:39.660 --> 02:41.250
+to create something that's truly unique,
+
+02:41.250 --> 02:44.643
+whereas auto regressive can create something that is new.
+
+02:45.660 --> 02:50.212
+So some research papers in the past,
+
+02:50.212 --> 02:53.010
+some engineers and researchers at Bytedance,
+
+02:53.010 --> 02:56.880
+which is TikTok, has shown that improvements,
+
+02:56.880 --> 02:59.067
+there are improvements in image generation
+
+02:59.067 --> 03:03.046
+in auto regressive models versus old diffusion models.
+
+03:03.046 --> 03:06.390
+The statement of the paper is that
+
+03:06.390 --> 03:09.270
+they say that auto regressive models beat diffusion,
+
+03:09.270 --> 03:11.130
+however, there is caveats
+
+03:11.130 --> 03:13.620
+which is much slower execution time.
+
+03:13.620 --> 03:16.200
+So some examples of it in action,
+
+03:16.200 --> 03:18.185
+you can see on the left is auto regressive.
+
+03:18.185 --> 03:20.595
+It starts on blurring the image
+
+03:20.595 --> 03:24.510
+and draws left to right top down,
+
+03:24.510 --> 03:27.720
+which is very similar to painting.
+
+03:27.720 --> 03:31.440
+Whereas the diffusion model creates random noise at first
+
+03:31.440 --> 03:35.370
+and tries to turn into something that you have seen before.
+
+03:35.370 --> 03:38.580
+And the diffusion model uses the GAN AC architecture.
+
+03:38.580 --> 03:43.580
+So during training it has two models working
+
+03:45.030 --> 03:47.040
+with each other, one that throws random noise
+
+03:47.040 --> 03:49.200
+and one that tries to verify whether
+
+03:49.200 --> 03:51.570
+that random noise is something that has seen before.
+
+03:51.570 --> 03:55.110
+And it keeps doing that until it can generate something
+
+03:55.110 --> 03:58.200
+that passes a smell test by the model that verifies it.
+
+03:58.200 --> 04:00.450
+However, auto regressive is trained
+
+04:00.450 --> 04:01.800
+with a different technique.
+
+04:03.000 --> 04:04.770
+So what does this mean to you?
+
+04:04.770 --> 04:06.840
+Generally, auto regressive models will be better
+
+04:06.840 --> 04:10.290
+for text generation and image generation within context.
+
+04:10.290 --> 04:11.550
+More often than not,
+
+04:11.550 --> 04:16.020
+they will probably be better at doing image variation.
+
+04:16.020 --> 04:19.710
+So I would encourage using it when they are available,
+
+04:19.710 --> 04:22.410
+they will, they are more compute intensive
+
+04:22.410 --> 04:24.830
+and I anticipate the cost of auto regressive models
+
+04:24.830 --> 04:26.133
+to go up in the future,
+
+04:27.330 --> 04:31.230
+and currently at the time of recording in early 2025,
+
+04:31.230 --> 04:33.180
+auto regressive models are less common
+
+04:33.180 --> 04:34.559
+than diffusion based models.
+
+04:34.559 --> 04:37.440
+For example, the two currently on the market
+
+04:37.440 --> 04:40.410
+are GPT 4o image generation, which is auto regressive
+
+04:40.410 --> 04:42.150
+as well as Gemini 2.0 Flash
+
+04:42.150 --> 04:45.093
+with image generation is also auto regressive.
+
+04:45.990 --> 04:50.820
+And if you have seen those Studio Ghibli pictures,
+
+04:50.820 --> 04:53.700
+that is the auto regressive made
+
+04:53.700 --> 04:56.400
+with the GPT 4o image generation.
+
+04:56.400 --> 04:57.233
+So,
+
+04:59.040 --> 05:03.450
+and one interesting take is that the skills
+
+05:03.450 --> 05:07.530
+of prompting are useful with both image generation
+
+05:07.530 --> 05:10.560
+as well with auto regressive as well as diffusion.
+
+05:10.560 --> 05:13.556
+That doesn't change is only the speed of execution,
+
+05:13.556 --> 05:17.430
+the quality and consistency of the images,
+
+05:17.430 --> 05:20.790
+as well as the cost of generation changes
+
+05:20.790 --> 05:22.140
+between the different models.
+
+05:22.140 --> 05:26.100
+So that covers auto regressive versus diffusion.
+
+05:26.100 --> 05:28.023
+Let's move on to the next section.

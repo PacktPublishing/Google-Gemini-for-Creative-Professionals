@@ -1,0 +1,281 @@
+1
+00:00:02,750 --> 00:00:06,717
+This is where a locked concept starts
+turning into real words people can read.
+
+2
+00:00:06,977 --> 00:00:08,637
+I want to start by killing a myth.
+
+3
+00:00:08,837 --> 00:00:10,917
+There's no single magic prompt for copy.
+
+4
+00:00:11,097 --> 00:00:15,277
+A social caption, a blog opener, and
+an ad headline are different jobs with
+
+5
+00:00:15,297 --> 00:00:19,277
+different rules. So instead of
+one magic prompt, I use a menu.
+
+6
+00:00:19,757 --> 00:00:22,417
+In this lecture, I'll show you the
+menu and how to use it in Gemini.
+
+7
+00:00:22,837 --> 00:00:25,437
+First, start every copy
+session with a locked concept.
+
+8
+00:00:26,177 --> 00:00:29,817
+This means working in the project chat
+where you made the decision, so Gemini has
+
+9
+00:00:29,837 --> 00:00:31,797
+the brief, the brand rules,
+and the direction already.
+
+10
+00:00:32,350 --> 00:00:36,150
+Then restate the concept in one line at the
+top of your request, even though it's in
+
+11
+00:00:36,170 --> 00:00:39,460
+the chat history. A one-line
+reminder keeps the output tight.
+
+12
+00:00:39,740 --> 00:00:43,800
+Ours is "The Ten-Minute Garden: ten
+quiet minutes to close the day gently."
+
+13
+00:00:43,960 --> 00:00:46,620
+And name the content type
+before you ask for anything.
+
+14
+00:00:46,920 --> 00:00:52,120
+That one word, caption, opener, or
+ad, changes what good looks like.
+
+15
+00:00:52,380 --> 00:00:53,880
+Why does this matter so much?
+
+16
+00:00:54,080 --> 00:00:56,820
+Because a lot of weak AI
+copy isn't badly written.
+
+17
+00:00:57,000 --> 00:00:59,490
+It's well-written copy for the wrong job.
+
+18
+00:00:59,730 --> 00:01:02,450
+A beautiful paragraph is
+a terrible ad headline.
+
+19
+00:01:02,650 --> 00:01:04,870
+A punchy headline is a
+terrible blog opener.
+
+20
+00:01:05,110 --> 00:01:08,790
+Name the content type, and that tells
+Gemini which kind of good you're after.
+
+21
+00:01:09,363 --> 00:01:14,763
+Here's the menu I use. On the short side,
+a social caption needs a hook, one idea,
+
+22
+00:01:15,003 --> 00:01:16,183
+and a soft call to action.
+
+23
+00:01:16,503 --> 00:01:19,863
+An ad headline is under eight
+words with one clear benefit.
+
+24
+00:01:20,413 --> 00:01:23,753
+A push notification or text message
+is one line and one action.
+
+25
+00:01:23,993 --> 00:01:28,213
+On the longer side, a blog opener
+sets a scene, then makes the point.
+
+26
+00:01:28,473 --> 00:01:33,293
+An email talks to one reader with one goal,
+and a product page says what it is, how
+
+27
+00:01:33,313 --> 00:01:34,513
+it feels, and what's in it.
+
+28
+00:01:34,923 --> 00:01:36,263
+Each of these has its own rules.
+
+29
+00:01:36,463 --> 00:01:40,603
+When you tell Gemini which one you want,
+and include those rules, the drafts land
+
+30
+00:01:40,623 --> 00:01:45,983
+much closer to finished. Let's go to the
+demo, and we're going to open up a new
+
+31
+00:01:46,003 --> 00:01:47,023
+chat.
+
+32
+00:01:48,683 --> 00:01:55,000
+So we're going to go ahead and always attach
+our brand template, and we're going to
+
+33
+00:01:55,020 --> 00:02:01,870
+drop in a prompt that has the concept, the
+rules, and the instructions for giving
+
+34
+00:02:01,890 --> 00:02:06,617
+multiple options. So we're going to go
+ahead and look how different these are.
+
+35
+00:02:06,897 --> 00:02:09,697
+And that's exactly right. The
+caption is light and conversational.
+
+36
+00:02:10,327 --> 00:02:14,547
+The opener paints a little scene of
+somebody putting their phone down, and the
+
+37
+00:02:14,567 --> 00:02:15,907
+headlines are short and punchy.
+
+38
+00:02:16,067 --> 00:02:18,627
+Same concept, but three
+very different jobs.
+
+39
+00:02:19,317 --> 00:02:21,077
+Notice how they still feel like one brand.
+
+40
+00:02:21,277 --> 00:02:26,357
+The caption, the opener, and the headlines
+all share the same calm attitude, because
+
+41
+00:02:26,377 --> 00:02:29,297
+they all came from the same concept
+and the same brand rules in this chat.
+
+42
+00:02:29,557 --> 00:02:31,777
+That's the payoff for locking
+a direction before you write.
+
+43
+00:02:32,017 --> 00:02:33,857
+Consistency comes almost for free.
+
+44
+00:02:34,027 --> 00:02:36,287
+If one of these misses,
+I don't start over.
+
+45
+00:02:36,467 --> 00:02:40,047
+I always say something like "option
+two, but make the hook a question,"
+
+46
+00:02:40,067 --> 00:02:45,887
+and keep moving. Small, specific revisions
+like that get you going much faster than
+
+47
+00:02:45,907 --> 00:02:50,380
+starting over again. A few small habits
+make these drafts so much easier to work
+
+48
+00:02:50,400 --> 00:02:54,820
+with. Ask for numbered options, so you can
+always say "use option two, but shorter."
+
+49
+00:02:55,620 --> 00:02:59,440
+Ask for word counts when length matters,
+because AI is not great at counting in its
+
+50
+00:02:59,460 --> 00:03:02,040
+head. And when you find a
+favorite, say so in the chat.
+
+51
+00:03:02,440 --> 00:03:06,840
+"Option two is the best so far" is something
+you could say, and you're building a
+
+52
+00:03:06,860 --> 00:03:08,950
+trail of decisions in the chat itself.
+
+53
+00:03:09,250 --> 00:03:12,316
+One more habit: save your best
+prompts for each content type.
+
+54
+00:03:12,336 --> 00:03:15,790
+Once you've got a caption prompt that
+works, you'll use it again for every post.
+
+55
+00:03:15,810 --> 00:03:20,250
+So keep them in a simple document, or save
+them as a skill you can call up at any
+
+56
+00:03:20,270 --> 00:03:23,263
+time. To recap, there's no magic prompt.
+
+57
+00:03:23,623 --> 00:03:28,103
+Use a content-type menu and
+start from the locked concept.
+
+58
+00:03:28,623 --> 00:03:32,363
+Restate it in one line, name the
+content type, and include its rules.
+
+59
+00:03:32,383 --> 00:03:36,423
+Then ask for numbered options and
+mark your best so far as you work.

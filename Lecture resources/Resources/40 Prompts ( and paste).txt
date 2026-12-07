@@ -1,0 +1,36 @@
+Canvas: documents, decks, and interactive prototypes: copy-and-paste prompts
+All prompts are word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Files for this demo:
+  Night Garden one-page brief.pdf and Night Garden locked concept summary.txt (only if your chat doesn't already have them)
+  6.2 - Evening timer sketch (demo upload).png
+
+================================================================================
+1. One-page campaign overview in Canvas
+(Tools menu, then Canvas. Paste and send.)
+--------------------------------------------------------------------------------
+In Canvas, write a one-page campaign overview for Night Garden, based on our brief and locked concept in this chat.
+Sections: the concept in one line, the audience, three key messages, the channel plan for Instagram, email, and the landing page, and a three-week timeline.
+Keep it under 400 words. Plain, clear headings.
+
+
+2. Edit one section in place
+(Highlight the "three key messages" section first, then send. Afterwards, type one word change yourself in the document.)
+--------------------------------------------------------------------------------
+Make these three messages shorter and more distinct from each other.
+
+
+3. Web page from the document
+(In the Canvas document: Create, then Web page. Click Preview. Then send:)
+--------------------------------------------------------------------------------
+Use our brand colors: deep green, moonlight cream, and a touch of lavender. Make the headline larger.
+
+
+4. Infographic from the same document
+(Back in the document: Create, then Infographic. Preview it briefly. No prompt needed.)
+
+
+5. Sketch to prototype
+(Upload 6.2 - Evening timer sketch (demo upload).png, or a photo of your own sketch, then send.)
+--------------------------------------------------------------------------------
+Turn this sketch into a simple interactive prototype in Canvas. Calm design, our brand colors.

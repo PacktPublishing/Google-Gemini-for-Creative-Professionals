@@ -1,0 +1,210 @@
+WEBVTT
+
+00:00:02.808 --> 00:00:04.768
+Here's the situation every creative knows.
+
+00:00:05.308 --> 00:00:09.628
+A client sends you a 40-minute call recording,
+a research deck, and a page of notes,
+
+00:00:09.728 --> 00:00:11.428
+and says everything you need is in here.
+
+00:00:11.828 --> 00:00:13.808
+It usually is, and it's just buried.
+
+00:00:14.388 --> 00:00:18.068
+In this lecture, I'll show you how to use
+Gemini to dig the brief out of the pile
+
+00:00:18.088 --> 00:00:20.988
+quickly and accurately without
+losing the detail that matters.
+
+00:00:21.217 --> 00:00:24.288
+I will use three passes.
+First, we extract.
+
+00:00:24.748 --> 00:00:27.448
+Ask Gemini to pull out specific
+things, not a general summary.
+
+00:00:27.808 --> 00:00:31.248
+Things like goals, audience, constraints,
+deadlines and direct quotes from the
+
+00:00:31.268 --> 00:00:36.428
+client. Quotes matter because the client's
+own words are often the best raw material
+
+00:00:36.448 --> 00:00:39.728
+for copy. Second, fill the template.
+
+00:00:40.268 --> 00:00:42.188
+Map what you found into a one-page brief.
+
+00:00:42.928 --> 00:00:45.208
+Job, audience, message, rules, done when.
+
+00:00:45.541 --> 00:00:47.941
+There's a blank copy of this
+template in the resources.
+
+00:00:48.681 --> 00:00:51.961
+And third, flag gaps. This is the
+pass that makes you look like a pro.
+
+00:00:52.601 --> 00:00:54.701
+Ask what's missing,
+unclear, or contradictory.
+
+00:00:55.301 --> 00:00:57.981
+Then you'll take those questions back to
+the client before you start the creative
+
+00:00:58.001 --> 00:00:58.801
+work.
+
+00:00:59.675 --> 00:01:05.128
+I'm going to go ahead and open Gemini and
+we're going to go ahead and upload some of
+
+00:01:05.148 --> 00:01:12.381
+our existing materials for this lecture and
+we're going to upload the research note
+
+00:01:12.401 --> 00:01:15.941
+as well as the call transcript
+that our client has provided.
+
+00:01:16.621 --> 00:01:19.217
+Let's go ahead and upload these files.
+
+00:01:19.615 --> 00:01:24.695
+And we're going to go ahead and paste the
+first prompt, which is the extract from
+
+00:01:24.715 --> 00:01:28.355
+these two files, extract the client goals,
+audience, constraints, and deadlines.
+
+00:01:29.235 --> 00:01:33.275
+So we read all this, it cited everything,
+and it pulled out the everyday
+
+00:01:33.435 --> 00:01:37.368
+positioning. Next we're going to fill
+up a one-page brief based on this.
+
+00:01:38.928 --> 00:01:42.648
+So we're going to fill up a one-page brief
+using only what's in the files, the job,
+
+00:01:42.888 --> 00:01:44.588
+the audience, etc., the message.
+
+00:01:45.228 --> 00:01:47.188
+And then last we're going
+to ask what's missing.
+
+00:01:48.250 --> 00:01:51.275
+Look at that. We pulled exact
+quotes with the source files.
+
+00:01:51.295 --> 00:01:56.215
+It filled a brief and wrote "unknown"
+for parts of the budget, which it wrote
+
+00:01:56.235 --> 00:02:00.028
+instead of guessing. These unclear details
+are stuff that we're going to have to go
+
+00:02:00.048 --> 00:02:03.568
+clarify, but if we made something
+up, that would have led to disaster.
+
+00:02:04.608 --> 00:02:06.128
+Now we're going to write an email.
+
+00:02:06.641 --> 00:02:09.841
+We're going to turn the most important
+questions into a short, friendly email to the
+
+00:02:09.861 --> 00:02:13.041
+client, under 100 words. This
+will help us clarify parts of it.
+
+00:02:13.475 --> 00:02:18.295
+So here it automatically lets us send
+from Gemini directly to the email and the
+
+00:02:18.315 --> 00:02:21.641
+three questions are should the
+creative feel more like this, etc.
+
+00:02:21.661 --> 00:02:24.015
+And once you have those
+details we can start.
+
+00:02:25.175 --> 00:02:27.755
+So a few rules keep summaries honest.
+
+00:02:28.315 --> 00:02:31.415
+Ask for exact quotes and the file that
+they came from so you can check them.
+
+00:02:31.795 --> 00:02:35.655
+Tell Gemini to write "unknown" instead of
+filling in gaps and AI tools are eager to
+
+00:02:35.675 --> 00:02:39.955
+be helpful. A confident guess in a brief
+can send a whole campaign the wrong way.
+
+00:02:40.435 --> 00:02:43.575
+Spot-check two or three items against the
+original and be careful with what you
+
+00:02:43.595 --> 00:02:47.615
+upload. Client contracts and confidential
+research may have rules about where they
+
+00:02:47.635 --> 00:02:51.215
+can go, so check first. This works with
+all kinds of source materials, by the way.
+
+00:02:51.455 --> 00:02:56.155
+Interview transcripts, survey results,
+customer reports, reviews, a competitor
+
+00:02:56.175 --> 00:02:57.155
+website copy,
+
+00:02:58.215 --> 00:02:59.835
+and even your own voice memos.
+
+00:03:00.715 --> 00:03:02.395
+Customer reviews are a gold mine for copy.
+
+00:03:02.415 --> 00:03:06.175
+Ask Gemini to pull the exact phrases
+customers use to describe how a product makes
+
+00:03:06.195 --> 00:03:10.455
+them feel, and you'll often find the
+next headline in their words, not yours.
+
+00:03:10.817 --> 00:03:13.828
+To recap, extract specifics,
+not a vague summary.
+
+00:03:14.348 --> 00:03:19.228
+Map them into your one-page brief and
+flag gaps and contradictions before any
+
+00:03:19.248 --> 00:03:23.888
+creative work starts. Always ask for quotes
+with sources and tell the AI to cite
+
+00:03:23.908 --> 00:03:25.108
+"unknown" instead of guessing.

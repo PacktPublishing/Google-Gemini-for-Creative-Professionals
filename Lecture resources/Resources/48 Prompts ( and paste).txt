@@ -1,0 +1,57 @@
+One brief, a full creative package: the prompts behind the package
+These are the prompts that made the assets shown on the package slides (still set, copy + motion).
+Nothing needs to be rebuilt before recording. Attach this file as a lecture resource.
+Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+================================================================================
+GEMINI (this course)
+================================================================================
+
+Hero A  (Create images)
+--------------------------------------------------------------------------------
+Create a wide 16:9 image for the Night Garden landing page hero.
+Subject: a glass teapot of loose herbal tea with lavender and lemon balm, and one ceramic mug, on a wooden windowsill.
+Setting: a small city apartment at dusk, a few lit windows visible outside, slightly out of focus.
+Mood: calm and unhurried, soft warm lamp light, deep green and moonlight cream tones with a hint of lavender.
+Composition: eye level, teapot on the right third, leave the left half calm and uncluttered for a headline.
+Photographic style, natural textures, no text in the image.
+
+Tagline graphic  (Create images)
+--------------------------------------------------------------------------------
+Create a 4:5 portrait quote card for Instagram.
+Text, exactly as written, nothing else: "Close the day gently."
+Small line under it: "Night Garden by Fernway Tea Co."
+Style: deep green background, moonlight cream lettering, a few hand-drawn lavender sprigs. Large, simple serif type, centered, lots of breathing room.
+
+Tin variant  (attach the tin reference photo first)
+--------------------------------------------------------------------------------
+Using the attached tin as the exact product, "the Fernway tin: matte deep green, cream label with a line drawing of a moon over leaves," create a square 1:1 feed image: the tin beside a mug on a small bedside table at night, warm lamp light. Keep the tin identical to the reference.
+
+Motion piece  (Create video; attach the approved hero still first)
+--------------------------------------------------------------------------------
+Convert this still into a video.
+Steam rises slowly from the mug and catches the lamp light, the lamp glow flickers very gently, and the camera pushes in slightly toward the windowsill. The teapot, mug, and window stay still and sharp. Quiet room ambience, no music.
+
+Tip: generate a few versions and keep the one where the product stays sharp the whole time. If a label warps, that's an instant no.
+
+Handoff doc  (optional)
+--------------------------------------------------------------------------------
+Turn my file list and notes into a one-page handoff doc with four sections: what's in the package, with file names; the brief and brand rules in one paragraph; where each asset goes, and its size; and what I checked and what's still open.
+
+
+================================================================================
+CHATGPT CUT (5117770)
+================================================================================
+
+Tagline graphic  (ChatGPT Images; this is the one ChatGPT-made image on the slide)
+--------------------------------------------------------------------------------
+Create a 4:5 portrait quote card for Instagram.
+Text, exactly as written, nothing else: "Close the day gently."
+Small line under it: "Night Garden by Fernway Tea Co."
+Style: deep green background, moonlight cream lettering, a few hand-drawn lavender sprigs. Large, simple serif type, centered, lots of breathing room.
+
+Hero and tin variant: the prompts above work in ChatGPT Images too. Attach the tin reference photo and reuse the same fixed tin description every time.
+
+Motion: ChatGPT doesn't generate video. Either take the approved hero still into a video tool with the motion prompt above, or ask ChatGPT for a GIF stand-in:
+--------------------------------------------------------------------------------
+Turn this image into a short looping animated GIF. Only the steam rises and the lamp light flickers gently. Everything else stays perfectly still. Keep the colors and composition exactly the same.

@@ -1,0 +1,25 @@
+Few-shot examples that steer style: copy-and-paste prompts
+All prompts are word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Use a FRESH chat, so the project history doesn't do the work for you.
+
+================================================================================
+1. Zero-shot
+--------------------------------------------------------------------------------
+Write five Instagram captions for Night Garden in a calm, premium tone.
+
+
+2. Few-shot
+(Same chat. Highlight one caption that clearly echoes the samples.)
+--------------------------------------------------------------------------------
+Here are three lines in our brand voice:
+1. "The kettle knows the day is done before you do."
+2. "Ten quiet minutes. No notifications invited."
+3. "Lavender, lemon balm, and the sound of nothing much."
+Write five Instagram captions for Night Garden in the same voice. Keep each under 20 words. No health or sleep claims.
+
+================================================================================
+Bonus, not in the spoken script ("this works for visuals too"). Upload two of your own earlier Night Garden stills, then send:
+--------------------------------------------------------------------------------
+Match the mood, light, and palette of these two images. Create one new image: the Fernway tin on a windowsill at dusk, steam rising from a simple ceramic cup beside it.
+(If Gemini doesn't switch to image creation on its own, open the tools menu and choose Create images.)

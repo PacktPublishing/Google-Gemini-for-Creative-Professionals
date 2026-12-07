@@ -1,0 +1,23 @@
+Prompting that gets usable creative output: copy-and-paste prompts
+All prompts are word for word from the script. Fernway Tea Co. and Night Garden are fictional brands for course demos.
+
+Use a FRESH chat (not the "Course project" chat, which already knows the locked tagline).
+
+================================================================================
+1. The vague prompt
+(Send it first and let it answer.)
+--------------------------------------------------------------------------------
+Write a tagline for my tea brand.
+
+
+2. The four-part prompt
+(Same chat. Scroll slowly through the answer and highlight one strong tagline and its rationale.)
+--------------------------------------------------------------------------------
+Write five taglines for Night Garden, a caffeine-free evening herbal tea from Fernway Tea Co.
+Audience: busy professionals aged 25 to 40 who want a calmer end to the day.
+Goal: launch posts on Instagram and a landing page.
+Constraints: under eight words each, warm and unhurried, no health or sleep claims, never use the words "hustle" or "grind".
+Format: a numbered list, each with a one-line rationale.
+
+================================================================================
+On camera: if one of the five makes a sleep or health claim anyway, point it out. It's a good live example of checking output against the constraints.

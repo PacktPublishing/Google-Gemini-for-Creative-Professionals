@@ -1,0 +1,11 @@
+Provenance, commercial use, and what stays human: copy-and-paste prompts
+Word for word from the script. Not legal advice.
+
+GEMINI DEMO
+(Settings & help: show where the terms and privacy information live. Then start a new chat, upload the ORIGINAL Hero A file downloaded from Gemini, and send:)
+--------------------------------------------------------------------------------
+Was this image made with Google AI? Check for a SynthID watermark.
+
+
+CHATGPT DEMO
+(No prompt. Open ChatGPT Settings and show where the terms and usage policies are linked. Then open OpenAI's help article on provenance signals / Content Credentials. The link is in 7.2 - Where to find terms and provenance tools.txt.)
